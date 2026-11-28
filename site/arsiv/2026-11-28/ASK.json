@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 428074146,
+  "imo": null,
+  "ad": "RAN",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-11-27T16:11:25Z",
+  "cikis_utc": "2026-11-28T18:14:27Z",
+  "sure_saat": 26.1,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 428009066,
+  "imo": 9839789,
+  "ad": "GAYA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-11-27T20:31:11Z",
+  "cikis_utc": "2026-11-27T22:22:13Z",
+  "sure_saat": 1.9,
+  "terminal": "",
+  "draft_giris_m": 4.4,
+  "draft_cikis_m": 4.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHQELON"
+ },
+ {
+  "mmsi": 261008252,
+  "imo": null,
+  "ad": "JULIA",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-11-28T11:52:36Z",
+  "cikis_utc": "2026-11-28T13:28:38Z",
+  "sure_saat": 1.6,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
