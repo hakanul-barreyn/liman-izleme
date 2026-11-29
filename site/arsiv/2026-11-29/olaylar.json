@@ -1,0 +1,1375 @@
+[
+ {
+  "id": 144941,
+  "kind": "draught",
+  "mmsi": 271054419,
+  "mmsi2": null,
+  "t_start": "2026-11-28T21:58:59Z",
+  "t_end": "2026-11-29T00:05:53Z",
+  "lat": 36.727853333333336,
+  "lon": 34.73032666666666,
+  "detail": {
+   "once": 7.3,
+   "sonra": 5.3,
+   "fark": -2.0
+  }
+ },
+ {
+  "id": 144693,
+  "kind": "stop",
+  "mmsi": 413058000,
+  "mmsi2": null,
+  "t_start": "2026-11-28T22:17:58Z",
+  "t_end": "2026-11-29T04:37:17Z",
+  "lat": 37.817916770833335,
+  "lon": 23.545835833333335,
+  "detail": {
+   "saat": 6.3,
+   "draft_once": 11.6,
+   "draft_sonra": 11.6
+  }
+ },
+ {
+  "id": 134548,
+  "kind": "spoof",
+  "mmsi": 636021307,
+  "mmsi2": null,
+  "t_start": "2026-11-29T00:27:32Z",
+  "t_end": "2026-11-29T00:27:32Z",
+  "lat": 32.31688666666667,
+  "lon": 34.527256666666666,
+  "detail": {
+   "konum": [
+    32.31688666666667,
+    34.527256666666666
+   ],
+   "onceki": [
+    31.851490000000002,
+    34.552263333333336
+   ],
+   "onceki_t": "2026-11-29T00:16:26Z",
+   "km": 51.8,
+   "gorunen_hiz_knot": 151
+  }
+ },
+ {
+  "id": 144882,
+  "kind": "draught",
+  "mmsi": 636022191,
+  "mmsi2": null,
+  "t_start": "2026-11-29T02:50:43Z",
+  "t_end": "2026-11-29T02:51:13Z",
+  "lat": 38.025036666666665,
+  "lon": 23.594153333333335,
+  "detail": {
+   "once": 7.7,
+   "sonra": 10.5,
+   "fark": 2.8
+  }
+ },
+ {
+  "id": 144192,
+  "kind": "stop",
+  "mmsi": 240260100,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:04:21Z",
+  "t_end": "2026-11-29T16:21:01Z",
+  "lat": 37.9124525,
+  "lon": 23.70247447368421,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144668,
+  "kind": "stop",
+  "mmsi": 241639000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:04:31Z",
+  "t_end": "2026-11-29T16:30:02Z",
+  "lat": 38.0396888034188,
+  "lon": 23.532802735042736,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 3.8,
+   "draft_sonra": 3.8
+  }
+ },
+ {
+  "id": 144085,
+  "kind": "stop",
+  "mmsi": 240338800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:04:33Z",
+  "t_end": "2026-11-29T13:17:52Z",
+  "lat": 37.9124348,
+  "lon": 23.7078532,
+  "detail": {
+   "saat": 8.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144265,
+  "kind": "stop",
+  "mmsi": 237810700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:04:53Z",
+  "t_end": "2026-11-29T16:25:03Z",
+  "lat": 37.91101369047619,
+  "lon": 23.704065912698415,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144140,
+  "kind": "stop",
+  "mmsi": 240871000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:02Z",
+  "t_end": "2026-11-29T16:26:03Z",
+  "lat": 38.0372098989899,
+  "lon": 23.533150101010104,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144872,
+  "kind": "stop",
+  "mmsi": 241739000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:02Z",
+  "t_end": "2026-11-29T16:28:12Z",
+  "lat": 38.024480833333335,
+  "lon": 23.525560885416667,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 3.4,
+   "draft_sonra": 3.4
+  }
+ },
+ {
+  "id": 144606,
+  "kind": "stop",
+  "mmsi": 240792500,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:13Z",
+  "t_end": "2026-11-29T12:31:51Z",
+  "lat": 37.91403785714285,
+  "lon": 23.701159761904762,
+  "detail": {
+   "saat": 7.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144335,
+  "kind": "stop",
+  "mmsi": 240341200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:20Z",
+  "t_end": "2026-11-29T16:31:01Z",
+  "lat": 37.912776981981985,
+  "lon": 23.700723558558558,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144278,
+  "kind": "stop",
+  "mmsi": 240482800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:35Z",
+  "t_end": "2026-11-29T16:25:56Z",
+  "lat": 37.91291381578947,
+  "lon": 23.701964078947366,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144248,
+  "kind": "stop",
+  "mmsi": 240182500,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:54Z",
+  "t_end": "2026-11-29T16:27:04Z",
+  "lat": 37.913710333333334,
+  "lon": 23.702272833333332,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144754,
+  "kind": "stop",
+  "mmsi": 241928000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:05:57Z",
+  "t_end": "2026-11-29T12:28:17Z",
+  "lat": 38.03615333333333,
+  "lon": 23.50889865079365,
+  "detail": {
+   "saat": 7.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144252,
+  "kind": "stop",
+  "mmsi": 240513800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:12Z",
+  "t_end": "2026-11-29T12:30:31Z",
+  "lat": 37.912541228070175,
+  "lon": 23.702352719298243,
+  "detail": {
+   "saat": 7.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144158,
+  "kind": "stop",
+  "mmsi": 239735200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:13Z",
+  "t_end": "2026-11-29T16:21:05Z",
+  "lat": 37.91349280701754,
+  "lon": 23.700849912280702,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144178,
+  "kind": "stop",
+  "mmsi": 239112700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:15Z",
+  "t_end": "2026-11-29T16:29:06Z",
+  "lat": 37.91345992063492,
+  "lon": 23.704454404761904,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 2.8,
+   "draft_sonra": 2.8
+  }
+ },
+ {
+  "id": 144339,
+  "kind": "stop",
+  "mmsi": 240258700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:21Z",
+  "t_end": "2026-11-29T16:23:41Z",
+  "lat": 37.912579625,
+  "lon": 23.702288375000002,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144096,
+  "kind": "stop",
+  "mmsi": 240442200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:23Z",
+  "t_end": "2026-11-29T16:28:22Z",
+  "lat": 37.87758901709402,
+  "lon": 23.726256324786323,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144372,
+  "kind": "stop",
+  "mmsi": 239878700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:33Z",
+  "t_end": "2026-11-29T16:27:53Z",
+  "lat": 37.911791578947366,
+  "lon": 23.705919298245615,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144273,
+  "kind": "stop",
+  "mmsi": 240013300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:36Z",
+  "t_end": "2026-11-29T16:28:16Z",
+  "lat": 37.87736066666666,
+  "lon": 23.725477277777777,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144405,
+  "kind": "stop",
+  "mmsi": 241873000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:06:36Z",
+  "t_end": "2026-11-29T16:27:37Z",
+  "lat": 37.910954901960785,
+  "lon": 23.704378039215687,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 2.4,
+   "draft_sonra": 2.4
+  }
+ },
+ {
+  "id": 144439,
+  "kind": "stop",
+  "mmsi": 256100000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:08:00Z",
+  "t_end": "2026-11-29T16:23:02Z",
+  "lat": 37.911028888888886,
+  "lon": 23.703301574074075,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 2.8,
+   "draft_sonra": 2.8
+  }
+ },
+ {
+  "id": 144216,
+  "kind": "stop",
+  "mmsi": 240680600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:08:01Z",
+  "t_end": "2026-11-29T16:24:42Z",
+  "lat": 37.91248226190476,
+  "lon": 23.702115,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144747,
+  "kind": "stop",
+  "mmsi": 538073032,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:08:11Z",
+  "t_end": "2026-11-29T16:28:11Z",
+  "lat": 40.81377984375,
+  "lon": 29.294653333333333,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144073,
+  "kind": "stop",
+  "mmsi": 241600000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:08:34Z",
+  "t_end": "2026-11-29T13:28:12Z",
+  "lat": 38.02451283950617,
+  "lon": 23.591702283950617,
+  "detail": {
+   "saat": 8.3,
+   "draft_once": 4.0,
+   "draft_sonra": 4.0
+  }
+ },
+ {
+  "id": 144196,
+  "kind": "stop",
+  "mmsi": 240679700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:21Z",
+  "t_end": "2026-11-29T16:29:11Z",
+  "lat": 37.91285903508772,
+  "lon": 23.70202039473684,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144735,
+  "kind": "stop",
+  "mmsi": 538003578,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:21Z",
+  "t_end": "2026-11-29T16:12:23Z",
+  "lat": 36.70165175438596,
+  "lon": 34.711692982456135,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": 11.3,
+   "draft_sonra": 11.3
+  }
+ },
+ {
+  "id": 144187,
+  "kind": "stop",
+  "mmsi": 241324000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:33Z",
+  "t_end": "2026-11-29T16:29:33Z",
+  "lat": 38.027213783783786,
+  "lon": 23.577683783783783,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 5.0,
+   "draft_sonra": 5.0
+  }
+ },
+ {
+  "id": 144081,
+  "kind": "stop",
+  "mmsi": 239392400,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:42Z",
+  "t_end": "2026-11-29T16:15:45Z",
+  "lat": 37.91338975,
+  "lon": 23.702711166666667,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144861,
+  "kind": "stop",
+  "mmsi": 636016736,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:48Z",
+  "t_end": "2026-11-29T16:30:53Z",
+  "lat": 38.02435066666667,
+  "lon": 23.533188222222222,
+  "detail": {
+   "saat": 11.4,
+   "draft_once": 5.4,
+   "draft_sonra": 5.4
+  }
+ },
+ {
+  "id": 144066,
+  "kind": "stop",
+  "mmsi": 240413200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:09:57Z",
+  "t_end": "2026-11-29T16:25:28Z",
+  "lat": 37.91264427083333,
+  "lon": 23.70226015625,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 1.7,
+   "draft_sonra": 1.7
+  }
+ },
+ {
+  "id": 144092,
+  "kind": "stop",
+  "mmsi": 237697600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:07Z",
+  "t_end": "2026-11-29T16:23:17Z",
+  "lat": 37.91161239583333,
+  "lon": 23.702497552083333,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144221,
+  "kind": "stop",
+  "mmsi": 240066500,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:19Z",
+  "t_end": "2026-11-29T16:25:49Z",
+  "lat": 37.87102576190476,
+  "lon": 23.734339523809524,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144149,
+  "kind": "stop",
+  "mmsi": 256027000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:21Z",
+  "t_end": "2026-11-29T16:30:19Z",
+  "lat": 38.036899166666664,
+  "lon": 23.502768480392156,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 2.4,
+   "draft_sonra": 2.4
+  }
+ },
+ {
+  "id": 144874,
+  "kind": "stop",
+  "mmsi": 538010119,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:21Z",
+  "t_end": "2026-11-29T16:25:22Z",
+  "lat": 37.86544780701754,
+  "lon": 23.54353745614035,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 9.9,
+   "draft_sonra": 9.9
+  }
+ },
+ {
+  "id": 144287,
+  "kind": "stop",
+  "mmsi": 248347000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:28Z",
+  "t_end": "2026-11-29T12:16:28Z",
+  "lat": 37.87563266666667,
+  "lon": 23.516117166666668,
+  "detail": {
+   "saat": 7.1,
+   "draft_once": 9.3,
+   "draft_sonra": 9.3
+  }
+ },
+ {
+  "id": 144153,
+  "kind": "stop",
+  "mmsi": 240265300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:10:44Z",
+  "t_end": "2026-11-29T16:30:23Z",
+  "lat": 37.912926190476185,
+  "lon": 23.706871865079364,
+  "detail": {
+   "saat": 11.3,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144573,
+  "kind": "stop",
+  "mmsi": 241469000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:11:20Z",
+  "t_end": "2026-11-29T16:25:20Z",
+  "lat": 38.03605392156863,
+  "lon": 23.513679901960785,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144232,
+  "kind": "stop",
+  "mmsi": 244690035,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:11:28Z",
+  "t_end": "2026-11-29T16:21:08Z",
+  "lat": 37.914075945945946,
+  "lon": 23.703790855855857,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": 2.7,
+   "draft_sonra": 2.7
+  }
+ },
+ {
+  "id": 144417,
+  "kind": "stop",
+  "mmsi": 240040300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:11:46Z",
+  "t_end": "2026-11-29T16:17:26Z",
+  "lat": 37.912632058823526,
+  "lon": 23.702157352941175,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144564,
+  "kind": "stop",
+  "mmsi": 209395000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:12:26Z",
+  "t_end": "2026-11-29T15:39:24Z",
+  "lat": 38.035168921568626,
+  "lon": 23.503564019607843,
+  "detail": {
+   "saat": 10.4,
+   "draft_once": 3.8,
+   "draft_sonra": 3.8
+  }
+ },
+ {
+  "id": 144875,
+  "kind": "stop",
+  "mmsi": 636018579,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:13:12Z",
+  "t_end": "2026-11-29T16:22:12Z",
+  "lat": 37.858396866666666,
+  "lon": 23.5330734,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": 8.5,
+   "draft_sonra": 8.5
+  }
+ },
+ {
+  "id": 144325,
+  "kind": "stop",
+  "mmsi": 240045800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:13:19Z",
+  "t_end": "2026-11-29T16:23:21Z",
+  "lat": 37.913943,
+  "lon": 23.703785888888888,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": 3.0,
+   "draft_sonra": 3.0
+  }
+ },
+ {
+  "id": 144648,
+  "kind": "stop",
+  "mmsi": 228009910,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:15:17Z",
+  "t_end": "2026-11-29T16:21:17Z",
+  "lat": 38.034004375,
+  "lon": 23.547213194444442,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144492,
+  "kind": "stop",
+  "mmsi": 240516400,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:16:01Z",
+  "t_end": "2026-11-29T16:19:02Z",
+  "lat": 37.913135000000004,
+  "lon": 23.70539119047619,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144382,
+  "kind": "stop",
+  "mmsi": 240546900,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:16:15Z",
+  "t_end": "2026-11-29T16:23:46Z",
+  "lat": 37.87514705882353,
+  "lon": 23.727794607843137,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144601,
+  "kind": "stop",
+  "mmsi": 239951600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:16:58Z",
+  "t_end": "2026-11-29T16:25:59Z",
+  "lat": 37.91423404761905,
+  "lon": 23.69991738095238,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144378,
+  "kind": "stop",
+  "mmsi": 240660600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:17:36Z",
+  "t_end": "2026-11-29T16:14:33Z",
+  "lat": 37.9132932,
+  "lon": 23.702386133333334,
+  "detail": {
+   "saat": 10.9,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144399,
+  "kind": "stop",
+  "mmsi": 239433300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:10Z",
+  "t_end": "2026-11-29T16:24:08Z",
+  "lat": 37.91091742424243,
+  "lon": 23.703732803030302,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144806,
+  "kind": "stop",
+  "mmsi": 240504200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:10Z",
+  "t_end": "2026-11-29T15:36:32Z",
+  "lat": 37.914354333333335,
+  "lon": 23.702466444444443,
+  "detail": {
+   "saat": 10.3,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144799,
+  "kind": "stop",
+  "mmsi": 268251601,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:16Z",
+  "t_end": "2026-11-29T16:18:14Z",
+  "lat": 38.032154444444444,
+  "lon": 23.54082811111111,
+  "detail": {
+   "saat": 11.0,
+   "draft_once": 3.3,
+   "draft_sonra": 3.3
+  }
+ },
+ {
+  "id": 144443,
+  "kind": "stop",
+  "mmsi": 207838220,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:21Z",
+  "t_end": "2026-11-29T16:30:21Z",
+  "lat": 37.91202333333334,
+  "lon": 23.701705,
+  "detail": {
+   "saat": 11.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144865,
+  "kind": "stop",
+  "mmsi": 636022682,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:29Z",
+  "t_end": "2026-11-29T13:21:29Z",
+  "lat": 40.943539791666666,
+  "lon": 28.744752916666666,
+  "detail": {
+   "saat": 8.1,
+   "draft_once": 5.5,
+   "draft_sonra": 5.5
+  }
+ },
+ {
+  "id": 144241,
+  "kind": "stop",
+  "mmsi": 240029700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:33Z",
+  "t_end": "2026-11-29T16:24:34Z",
+  "lat": 37.91267125,
+  "lon": 23.70213125,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144425,
+  "kind": "stop",
+  "mmsi": 240496400,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:18:49Z",
+  "t_end": "2026-11-29T16:24:49Z",
+  "lat": 37.91358259259259,
+  "lon": 23.701178703703704,
+  "detail": {
+   "saat": 11.1,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144548,
+  "kind": "stop",
+  "mmsi": 240189900,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:21:02Z",
+  "t_end": "2026-11-29T16:18:05Z",
+  "lat": 37.91164933333334,
+  "lon": 23.702097,
+  "detail": {
+   "saat": 11.0,
+   "draft_once": 3.1,
+   "draft_sonra": 3.1
+  }
+ },
+ {
+  "id": 144364,
+  "kind": "stop",
+  "mmsi": 240761400,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:22:21Z",
+  "t_end": "2026-11-29T16:25:19Z",
+  "lat": 37.91344652777778,
+  "lon": 23.701340416666667,
+  "detail": {
+   "saat": 11.0,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144554,
+  "kind": "stop",
+  "mmsi": 636022191,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:22:36Z",
+  "t_end": "2026-11-29T16:13:36Z",
+  "lat": 38.025051562499996,
+  "lon": 23.5941665625,
+  "detail": {
+   "saat": 10.8,
+   "draft_once": 10.5,
+   "draft_sonra": 10.5
+  }
+ },
+ {
+  "id": 144567,
+  "kind": "stop",
+  "mmsi": 240630200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:30:42Z",
+  "t_end": "2026-11-29T16:30:39Z",
+  "lat": 37.91211634920635,
+  "lon": 23.706733174603176,
+  "detail": {
+   "saat": 11.0,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144576,
+  "kind": "stop",
+  "mmsi": 240708000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:31:16Z",
+  "t_end": "2026-11-29T16:23:58Z",
+  "lat": 38.0376141025641,
+  "lon": 23.532758076923077,
+  "detail": {
+   "saat": 10.9,
+   "draft_once": 4.0,
+   "draft_sonra": 4.0
+  }
+ },
+ {
+  "id": 144184,
+  "kind": "stop",
+  "mmsi": 229153000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:31:34Z",
+  "t_end": "2026-11-29T16:25:33Z",
+  "lat": 37.91384622222222,
+  "lon": 23.703888555555558,
+  "detail": {
+   "saat": 10.9,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144851,
+  "kind": "stop",
+  "mmsi": 314001077,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:33:45Z",
+  "t_end": "2026-11-29T16:21:44Z",
+  "lat": 36.67722688888889,
+  "lon": 34.71142777777778,
+  "detail": {
+   "saat": 10.8,
+   "draft_once": 11.0,
+   "draft_sonra": 11.0
+  }
+ },
+ {
+  "id": 144437,
+  "kind": "stop",
+  "mmsi": 239076600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T05:35:28Z",
+  "t_end": "2026-11-29T16:26:26Z",
+  "lat": 37.913711944444444,
+  "lon": 23.70601152777778,
+  "detail": {
+   "saat": 10.8,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144244,
+  "kind": "stop",
+  "mmsi": 538070955,
+  "mmsi2": null,
+  "t_start": "2026-11-29T06:15:14Z",
+  "t_end": "2026-11-29T13:17:46Z",
+  "lat": 37.862540256410256,
+  "lon": 23.74295551282051,
+  "detail": {
+   "saat": 7.0,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144738,
+  "kind": "stop",
+  "mmsi": 240179400,
+  "mmsi2": null,
+  "t_start": "2026-11-29T06:23:28Z",
+  "t_end": "2026-11-29T16:27:57Z",
+  "lat": 38.03989113095238,
+  "lon": 23.532443154761904,
+  "detail": {
+   "saat": 10.1,
+   "draft_once": 6.2,
+   "draft_sonra": 6.2
+  }
+ },
+ {
+  "id": 144604,
+  "kind": "stop",
+  "mmsi": 229892000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T06:25:46Z",
+  "t_end": "2026-11-29T16:18:54Z",
+  "lat": 37.8707267948718,
+  "lon": 23.73507782051282,
+  "detail": {
+   "saat": 9.9,
+   "draft_once": 2.0,
+   "draft_sonra": 2.0
+  }
+ },
+ {
+  "id": 144343,
+  "kind": "stop",
+  "mmsi": 240627900,
+  "mmsi2": null,
+  "t_start": "2026-11-29T07:44:31Z",
+  "t_end": "2026-11-29T16:29:31Z",
+  "lat": 37.91336455555555,
+  "lon": 23.70277433333333,
+  "detail": {
+   "saat": 8.8,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144225,
+  "kind": "stop",
+  "mmsi": 240138600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T07:46:04Z",
+  "t_end": "2026-11-29T16:25:06Z",
+  "lat": 38.03878666666667,
+  "lon": 23.555312352941176,
+  "detail": {
+   "saat": 8.7,
+   "draft_once": 2.4,
+   "draft_sonra": 2.4
+  }
+ },
+ {
+  "id": 144469,
+  "kind": "stop",
+  "mmsi": 240541200,
+  "mmsi2": null,
+  "t_start": "2026-11-29T07:47:43Z",
+  "t_end": "2026-11-29T16:11:42Z",
+  "lat": 37.91262440476191,
+  "lon": 23.705213571428573,
+  "detail": {
+   "saat": 8.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144459,
+  "kind": "stop",
+  "mmsi": 249506000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T07:49:54Z",
+  "t_end": "2026-11-29T16:16:55Z",
+  "lat": 37.87541212121212,
+  "lon": 23.727633484848482,
+  "detail": {
+   "saat": 8.5,
+   "draft_once": 2.7,
+   "draft_sonra": 2.7
+  }
+ },
+ {
+  "id": 144789,
+  "kind": "stop",
+  "mmsi": 563261300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:24:54Z",
+  "t_end": "2026-11-29T16:27:58Z",
+  "lat": 36.68803088235295,
+  "lon": 34.74199196078432,
+  "detail": {
+   "saat": 8.1,
+   "draft_once": 11.6,
+   "draft_sonra": 11.6
+  }
+ },
+ {
+  "id": 144712,
+  "kind": "stop",
+  "mmsi": 240485100,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:25:37Z",
+  "t_end": "2026-11-29T16:28:36Z",
+  "lat": 37.91304988095238,
+  "lon": 23.705751666666668,
+  "detail": {
+   "saat": 8.0,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144544,
+  "kind": "stop",
+  "mmsi": 241772000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:26:15Z",
+  "t_end": "2026-11-29T16:14:17Z",
+  "lat": 37.915259393939394,
+  "lon": 23.704398787878787,
+  "detail": {
+   "saat": 7.8,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144868,
+  "kind": "stop",
+  "mmsi": 241262000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:27:10Z",
+  "t_end": "2026-11-29T16:30:10Z",
+  "lat": 38.02089948717949,
+  "lon": 23.537106923076923,
+  "detail": {
+   "saat": 8.1,
+   "draft_once": 4.7,
+   "draft_sonra": 4.7
+  }
+ },
+ {
+  "id": 144431,
+  "kind": "stop",
+  "mmsi": 256911000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:30:21Z",
+  "t_end": "2026-11-29T16:18:23Z",
+  "lat": 37.91166255555556,
+  "lon": 23.70234977777778,
+  "detail": {
+   "saat": 7.8,
+   "draft_once": 3.0,
+   "draft_sonra": 3.0
+  }
+ },
+ {
+  "id": 144212,
+  "kind": "stop",
+  "mmsi": 240588800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:36:13Z",
+  "t_end": "2026-11-29T16:28:03Z",
+  "lat": 37.91089183333334,
+  "lon": 23.703944166666666,
+  "detail": {
+   "saat": 7.9,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144624,
+  "kind": "stop",
+  "mmsi": 240302900,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:36:29Z",
+  "t_end": "2026-11-29T16:12:30Z",
+  "lat": 37.912829375,
+  "lon": 23.705881249999997,
+  "detail": {
+   "saat": 7.6,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144847,
+  "kind": "stop",
+  "mmsi": 538009882,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:37:23Z",
+  "t_end": "2026-11-29T16:28:28Z",
+  "lat": 38.02457366666666,
+  "lon": 23.594336666666667,
+  "detail": {
+   "saat": 7.9,
+   "draft_once": 10.4,
+   "draft_sonra": 10.4
+  }
+ },
+ {
+  "id": 144329,
+  "kind": "stop",
+  "mmsi": 232060738,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:37:42Z",
+  "t_end": "2026-11-29T15:16:44Z",
+  "lat": 37.914998125,
+  "lon": 23.701279166666666,
+  "detail": {
+   "saat": 6.7,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144688,
+  "kind": "stop",
+  "mmsi": 240748700,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:47:05Z",
+  "t_end": "2026-11-29T16:14:07Z",
+  "lat": 37.915424259259254,
+  "lon": 23.701943148148146,
+  "detail": {
+   "saat": 7.5,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144316,
+  "kind": "stop",
+  "mmsi": 207842360,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:49:12Z",
+  "t_end": "2026-11-29T16:25:11Z",
+  "lat": 37.91212458333333,
+  "lon": 23.701440138888888,
+  "detail": {
+   "saat": 7.6,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144288,
+  "kind": "stop",
+  "mmsi": 240524000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T08:58:52Z",
+  "t_end": "2026-11-29T16:16:54Z",
+  "lat": 38.036055833333336,
+  "lon": 23.527096874999998,
+  "detail": {
+   "saat": 7.3,
+   "draft_once": 5.0,
+   "draft_sonra": 5.0
+  }
+ },
+ {
+  "id": 144320,
+  "kind": "stop",
+  "mmsi": 240597300,
+  "mmsi2": null,
+  "t_start": "2026-11-29T09:00:14Z",
+  "t_end": "2026-11-29T16:24:16Z",
+  "lat": 37.91185266666666,
+  "lon": 23.70174383333333,
+  "detail": {
+   "saat": 7.4,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144168,
+  "kind": "stop",
+  "mmsi": 319136600,
+  "mmsi2": null,
+  "t_start": "2026-11-29T09:00:16Z",
+  "t_end": "2026-11-29T16:27:20Z",
+  "lat": 37.911164166666666,
+  "lon": 23.703357333333333,
+  "detail": {
+   "saat": 7.5,
+   "draft_once": 3.0,
+   "draft_sonra": 3.0
+  }
+ },
+ {
+  "id": 144475,
+  "kind": "stop",
+  "mmsi": 239784800,
+  "mmsi2": null,
+  "t_start": "2026-11-29T09:01:06Z",
+  "t_end": "2026-11-29T16:31:01Z",
+  "lat": 37.91506733333333,
+  "lon": 23.7014475,
+  "detail": {
+   "saat": 7.5,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144464,
+  "kind": "stop",
+  "mmsi": 240752500,
+  "mmsi2": null,
+  "t_start": "2026-11-29T10:14:34Z",
+  "t_end": "2026-11-29T16:23:36Z",
+  "lat": 37.91086574074074,
+  "lon": 23.706087222222223,
+  "detail": {
+   "saat": 6.2,
+   "draft_once": null,
+   "draft_sonra": null
+  }
+ },
+ {
+  "id": 144698,
+  "kind": "stop",
+  "mmsi": 667002310,
+  "mmsi2": null,
+  "t_start": "2026-11-29T10:22:05Z",
+  "t_end": "2026-11-29T16:31:08Z",
+  "lat": 36.76943333333333,
+  "lon": 34.73039378787879,
+  "detail": {
+   "saat": 6.2,
+   "draft_once": 11.8,
+   "draft_sonra": 11.8
+  }
+ },
+ {
+  "id": 144128,
+  "kind": "stop",
+  "mmsi": 241011000,
+  "mmsi2": null,
+  "t_start": "2026-11-29T10:27:07Z",
+  "t_end": "2026-11-29T16:29:02Z",
+  "lat": 38.02891277777778,
+  "lon": 23.59560611111111,
+  "detail": {
+   "saat": 6.0,
+   "draft_once": 3.0,
+   "draft_sonra": 3.0
+  }
+ },
+ {
+  "id": 144881,
+  "kind": "draught",
+  "mmsi": 311000706,
+  "mmsi2": null,
+  "t_start": "2026-11-29T16:00:54Z",
+  "t_end": "2026-11-29T16:07:27Z",
+  "lat": 37.97663166666667,
+  "lon": 23.54686333333333,
+  "detail": {
+   "once": 5.8,
+   "sonra": 7.6,
+   "fark": 1.8
+  }
+ }
+]
