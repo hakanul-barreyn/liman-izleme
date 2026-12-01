@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 273353340,
+  "imo": 9602825,
+  "ad": "GLORIA",
+  "tip": "Tanker",
+  "giris_utc": "2026-11-30T20:39:17Z",
+  "cikis_utc": "2026-11-30T23:51:17Z",
+  "sure_saat": 3.2,
+  "terminal": "",
+  "draft_giris_m": 3.0,
+  "draft_cikis_m": 3.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "EG PSD"
+ }
+]
