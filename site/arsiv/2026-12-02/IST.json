@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 577769000,
+  "imo": 9275763,
+  "ad": "TUTUS",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-01T17:09:03Z",
+  "cikis_utc": "2026-12-01T22:48:02Z",
+  "sure_saat": 5.6,
+  "terminal": "",
+  "draft_giris_m": 8.0,
+  "draft_cikis_m": 8.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "TR IST"
+ }
+]

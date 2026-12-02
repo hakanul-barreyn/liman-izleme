@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 428009065,
+  "imo": 9477957,
+  "ad": "DANCHOR VIII",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-01T17:02:02Z",
+  "cikis_utc": "2026-12-02T01:23:17Z",
+  "sure_saat": 8.4,
+  "terminal": "",
+  "draft_giris_m": 2.5,
+  "draft_cikis_m": 2.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "HADERA"
+ },
+ {
+  "mmsi": 636021575,
+  "imo": 9485461,
+  "ad": "HALO",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-01T17:05:29Z",
+  "cikis_utc": "2026-12-02T01:12:11Z",
+  "sure_saat": 8.1,
+  "terminal": "",
+  "draft_giris_m": 5.1,
+  "draft_cikis_m": 5.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 636019744,
+  "imo": 9300843,
+  "ad": "OSPREY S",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-01T17:21:06Z",
+  "cikis_utc": "2026-12-02T01:21:04Z",
+  "sure_saat": 8.0,
+  "terminal": "",
+  "draft_giris_m": 10.2,
+  "draft_cikis_m": 10.2,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ }
+]
