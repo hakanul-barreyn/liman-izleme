@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 636021575,
+  "imo": 9485461,
+  "ad": "HALO",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-02T21:06:54Z",
+  "cikis_utc": "2026-12-03T01:35:52Z",
+  "sure_saat": 4.5,
+  "terminal": "",
+  "draft_giris_m": 5.1,
+  "draft_cikis_m": 5.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 636019744,
+  "imo": 9300843,
+  "ad": "OSPREY S",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-02T21:12:32Z",
+  "cikis_utc": "2026-12-02T23:33:31Z",
+  "sure_saat": 2.3,
+  "terminal": "",
+  "draft_giris_m": 10.2,
+  "draft_cikis_m": 10.2,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 636021575,
+  "imo": 9485461,
+  "ad": "HALO",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-03T10:14:21Z",
+  "cikis_utc": "2026-12-03T18:45:41Z",
+  "sure_saat": 8.5,
+  "terminal": "",
+  "draft_giris_m": 5.1,
+  "draft_cikis_m": 5.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 352001323,
+  "imo": 9360283,
+  "ad": "MSC AUBE F",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-03T10:24:45Z",
+  "cikis_utc": "2026-12-03T18:46:12Z",
+  "sure_saat": 8.4,
+  "terminal": "",
+  "draft_giris_m": 7.5,
+  "draft_cikis_m": 7.8,
+  "draft_fark_m": 0.3,
+  "beyan_edilen_varis": "ILASH"
+ },
+ {
+  "mmsi": 249830000,
+  "imo": 9403229,
+  "ad": "JAMAICA",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-03T15:27:47Z",
+  "cikis_utc": "2026-12-03T18:45:36Z",
+  "sure_saat": 3.3,
+  "terminal": "",
+  "draft_giris_m": 11.6,
+  "draft_cikis_m": 11.6,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILASH->ILHFA"
+ }
+]

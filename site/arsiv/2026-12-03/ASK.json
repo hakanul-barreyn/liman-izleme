@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 428009066,
+  "imo": 9839789,
+  "ad": "GAYA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-02T21:07:14Z",
+  "cikis_utc": "2026-12-02T23:33:34Z",
+  "sure_saat": 2.4,
+  "terminal": "",
+  "draft_giris_m": 4.4,
+  "draft_cikis_m": 4.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHQELON"
+ },
+ {
+  "mmsi": 428009067,
+  "imo": 9839777,
+  "ad": "LUBRANI",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-02T21:20:34Z",
+  "cikis_utc": "2026-12-03T01:42:26Z",
+  "sure_saat": 4.4,
+  "terminal": "",
+  "draft_giris_m": 4.7,
+  "draft_cikis_m": 4.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHKELON"
+ },
+ {
+  "mmsi": 261008252,
+  "imo": null,
+  "ad": "JULIA",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-12-02T23:07:36Z",
+  "cikis_utc": "2026-12-03T01:43:38Z",
+  "sure_saat": 2.6,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 428009067,
+  "imo": 9839777,
+  "ad": "LUBRANI",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-03T06:29:23Z",
+  "cikis_utc": "2026-12-03T18:18:21Z",
+  "sure_saat": 11.8,
+  "terminal": "",
+  "draft_giris_m": 4.7,
+  "draft_cikis_m": 4.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHKELON"
+ },
+ {
+  "mmsi": 261008252,
+  "imo": null,
+  "ad": "JULIA",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-12-03T15:55:35Z",
+  "cikis_utc": "2026-12-03T18:19:38Z",
+  "sure_saat": 2.4,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
