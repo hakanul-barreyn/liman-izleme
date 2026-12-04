@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 636021575,
+  "imo": 9485461,
+  "ad": "HALO",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-03T22:00:42Z",
+  "cikis_utc": "2026-12-04T06:40:31Z",
+  "sure_saat": 8.7,
+  "terminal": "",
+  "draft_giris_m": 5.1,
+  "draft_cikis_m": 5.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 636024914,
+  "imo": 9507702,
+  "ad": "CONTSHIP ERA",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-03T22:03:42Z",
+  "cikis_utc": "2026-12-04T02:53:22Z",
+  "sure_saat": 4.8,
+  "terminal": "",
+  "draft_giris_m": 7.1,
+  "draft_cikis_m": 7.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 563061100,
+  "imo": 9827475,
+  "ad": "CHEMICAL ENTERPRISE",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-03T22:25:22Z",
+  "cikis_utc": "2026-12-04T06:36:02Z",
+  "sure_saat": 8.2,
+  "terminal": "",
+  "draft_giris_m": 6.4,
+  "draft_cikis_m": 6.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHDOD"
+ },
+ {
+  "mmsi": 248011000,
+  "imo": 9539858,
+  "ad": "ATHLOS",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-04T18:41:57Z",
+  "cikis_utc": "",
+  "sure_saat": 3.8,
+  "terminal": "",
+  "draft_giris_m": 5.0,
+  "draft_cikis_m": 5.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 215800600,
+  "imo": 9325800,
+  "ad": "LIR",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-04T20:13:10Z",
+  "cikis_utc": "",
+  "sure_saat": 2.3,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
