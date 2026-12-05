@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 249209000,
+  "imo": 9393395,
+  "ad": "LILIUM THERESA",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-04T18:42:03Z",
+  "cikis_utc": "2026-12-05T05:15:12Z",
+  "sure_saat": 10.6,
+  "terminal": "",
+  "draft_giris_m": 5.3,
+  "draft_cikis_m": 5.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "GRASS>TRYAL"
+ },
+ {
+  "mmsi": 308122000,
+  "imo": 9015199,
+  "ad": "NEDERLAND STREAM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-04T18:43:21Z",
+  "cikis_utc": "2026-12-05T13:19:31Z",
+  "sure_saat": 18.6,
+  "terminal": "",
+  "draft_giris_m": 7.0,
+  "draft_cikis_m": 7.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ALOHA"
+ },
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-05T03:13:22Z",
+  "cikis_utc": "2026-12-05T08:36:03Z",
+  "sure_saat": 5.4,
+  "terminal": "",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ESKIHISAR<=>TAVSANLI"
+ },
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-05T12:21:14Z",
+  "cikis_utc": "2026-12-05T14:29:05Z",
+  "sure_saat": 2.1,
+  "terminal": "",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ESKIHISAR<=>TAVSANLI"
+ }
+]
