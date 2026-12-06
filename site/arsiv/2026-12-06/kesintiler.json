@@ -1,0 +1,3200 @@
+[
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-19T21:01:20Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-22T20:42:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T13:22:54Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-23T19:37:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T19:37:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-23T20:19:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T21:10:20Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T22:00:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-23T22:30:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T22:30:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-23T23:21:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-23T23:21:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T09:00:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T09:00:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T10:06:40Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T10:06:40Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T10:46:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T10:46:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T11:56:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T12:06:39Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T13:22:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T13:22:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T16:14:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T16:14:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-24T17:05:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T17:05:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T17:05:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T19:17:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T21:55:55Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-24T23:06:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-24T23:06:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T01:48:13Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T07:55:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T07:55:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T09:12:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T09:12:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-25T10:09:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T10:09:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-25T11:59:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-25T13:15:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T13:15:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T13:15:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T15:30:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T15:30:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T17:32:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T20:15:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-25T20:54:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T20:54:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T20:54:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T22:06:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-25T22:36:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-25T23:13:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T00:08:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T01:07:25Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T04:27:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T04:27:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T04:37:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T05:34:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T06:10:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-26T07:13:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T09:30:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T09:30:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T10:18:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T10:18:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T10:38:07Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T12:38:36Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T12:38:37Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T15:17:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T15:17:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T15:27:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T15:27:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T16:29:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T16:29:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T16:39:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T16:39:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T17:24:54Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T17:24:54Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T17:34:54Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T18:05:40Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T18:25:40Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T18:25:40Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T19:06:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T19:06:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T19:16:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T19:36:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T19:36:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T20:22:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T20:22:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T20:32:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T20:42:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T20:42:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-26T20:53:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-26T20:53:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T20:53:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-26T23:54:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T03:34:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T04:08:55Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T05:14:01Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T05:14:01Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T05:44:01Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T06:12:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T07:44:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T07:44:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-27T09:00:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T09:00:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T09:00:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T11:26:14Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T11:36:14Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T11:36:14Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T11:56:47Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T12:06:47Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T12:16:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T12:16:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T13:40:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T13:40:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T17:24:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T17:24:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T17:34:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T17:34:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T20:17:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T21:14:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-27T21:34:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T21:34:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-27T22:55:37Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T04:34:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T04:34:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T09:51:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T10:01:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T11:00:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T11:00:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T11:20:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T11:20:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T11:30:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T11:30:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T13:05:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T13:05:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T13:25:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T13:25:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-28T15:45:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T15:45:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T15:45:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T18:13:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T18:23:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T18:23:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T18:47:07Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-28T19:51:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T19:51:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T19:51:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-28T20:45:59Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T20:45:59Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-28T21:44:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T21:44:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T23:02:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T23:02:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T23:12:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T23:12:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-28T23:22:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T23:22:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T23:40:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-28T23:50:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T00:00:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T00:00:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T03:56:46Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T03:56:46Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T05:34:03Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T05:58:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T06:38:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T07:05:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T07:45:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T07:45:31Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T09:52:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T09:52:12Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T10:22:13Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T10:22:13Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T10:51:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T10:51:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T10:51:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T11:48:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T11:48:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T12:28:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T12:28:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T14:02:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T14:02:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T15:43:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T15:43:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T16:13:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T16:13:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T16:45:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T16:45:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T16:45:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T17:44:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T17:44:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T17:44:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T18:49:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T18:49:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T18:49:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T19:53:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T19:53:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T19:53:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T21:28:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T21:28:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-29T22:45:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-29T22:45:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-29T22:45:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T01:09:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T01:09:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T02:58:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T02:58:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T04:18:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T04:18:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T04:48:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T04:48:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T06:13:47Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-30T10:20:46Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T10:20:46Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T10:20:46Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T11:59:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-30T13:12:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T13:12:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T13:12:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-30T15:02:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T15:02:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T16:32:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T16:32:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T16:42:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T16:42:16Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T17:20:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T17:20:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T17:30:14Z",
+  "t_end": null,
+  "reason": "InvalidStatus: server rejected WebSocket connection: HTTP 503"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T17:30:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T17:40:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T17:40:23Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T18:22:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T18:22:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T18:32:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T18:32:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-30T19:04:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T19:04:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T19:04:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T20:45:01Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T20:45:01Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-11-30T20:54:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T20:54:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T20:54:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T22:05:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T22:05:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T23:18:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T23:18:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-11-30T23:38:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-11-30T23:38:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T01:44:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T01:44:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T02:14:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T02:14:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T04:06:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T04:06:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T04:16:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T04:16:38Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-01T06:13:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T06:13:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T06:13:09Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T09:46:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T09:46:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T09:56:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T09:56:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T10:06:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T10:06:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T12:08:59Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-01T15:06:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T15:06:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T15:06:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T17:28:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T19:05:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T19:05:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T19:15:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T19:15:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T21:12:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-01T23:21:55Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-01T23:21:55Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T03:21:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T03:21:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T03:21:32Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T06:45:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T06:45:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T08:24:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T08:24:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T08:24:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T11:14:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T11:14:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T11:14:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T14:06:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T14:06:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T14:06:24Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T16:22:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T16:22:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T16:22:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-02T18:55:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T18:55:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T18:55:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T21:11:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T21:11:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T21:31:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T21:31:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-02T23:28:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-02T23:28:35Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T00:58:07Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T01:28:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T01:28:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T01:38:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T01:38:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T06:30:02Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T06:30:02Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T06:50:03Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T06:50:03Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T07:00:03Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T07:00:03Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T10:22:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T10:22:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T15:35:25Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T15:35:25Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T18:08:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T18:08:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T18:18:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T18:28:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T18:28:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T18:38:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T18:38:51Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-03T19:54:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T19:54:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T19:54:11Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T22:03:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T22:03:33Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-03T23:44:19Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-03T23:44:19Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T04:15:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T04:15:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T04:25:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T04:35:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T04:35:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T05:59:55Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T06:09:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T06:09:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-04T07:16:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T07:16:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T07:16:08Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T10:52:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T10:52:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T12:00:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T12:30:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T12:30:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T12:40:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T12:40:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-04T15:04:22Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T15:04:22Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T15:04:22Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-04T16:02:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T16:02:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T16:02:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-04T16:59:58Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T17:57:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T18:17:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T18:17:42Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T19:32:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T19:32:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T19:42:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T19:42:45Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T20:18:25Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T20:28:25Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T22:31:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T22:31:53Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T23:03:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-04T23:13:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T23:13:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-04T23:23:21Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T00:23:26Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T00:33:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T01:18:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T01:48:30Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T02:57:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T03:37:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T04:19:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T04:39:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T04:39:00Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T04:59:36Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T05:09:36Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T07:46:17Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T11:34:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T11:34:10Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T13:08:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T13:08:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T13:18:34Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T14:15:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T14:25:50Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T14:55:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T15:25:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T15:25:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T15:45:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T15:45:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T15:45:15Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T16:47:49Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T17:46:02Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T18:49:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T18:49:48Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T20:24:05Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T20:48:52Z",
+  "t_end": "2026-12-05T21:26:05Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T20:48:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T20:58:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T21:08:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T21:08:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T21:28:52Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-05T21:36:42Z",
+  "t_end": "2026-12-05T21:45:44Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-05T22:33:45Z",
+  "t_end": "2026-12-05T22:44:17Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T23:14:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T23:14:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-05T23:32:18Z",
+  "t_end": "2026-12-05T23:42:10Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-05T23:42:20Z",
+  "t_end": "2026-12-05T23:42:46Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T23:42:20Z",
+  "t_end": "2026-12-05T23:42:46Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-05T23:42:20Z",
+  "t_end": "2026-12-05T23:42:47Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-05T23:52:20Z",
+  "t_end": "2026-12-05T23:52:47Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T00:02:20Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T00:02:20Z",
+  "t_end": "2026-12-06T00:13:45Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T00:30:11Z",
+  "t_end": "2026-12-06T01:02:15Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T01:02:28Z",
+  "t_end": "2026-12-06T01:13:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T01:02:28Z",
+  "t_end": "2026-12-06T01:19:00Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T01:02:28Z",
+  "t_end": "2026-12-06T01:19:00Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T01:22:29Z",
+  "t_end": "2026-12-06T01:28:36Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T01:22:29Z",
+  "t_end": "2026-12-06T01:28:36Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T01:42:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T01:42:29Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T01:50:19Z",
+  "t_end": "2026-12-06T02:13:59Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T02:14:11Z",
+  "t_end": "2026-12-06T02:35:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T02:14:11Z",
+  "t_end": "2026-12-06T02:35:52Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T02:14:11Z",
+  "t_end": "2026-12-06T02:35:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T02:44:11Z",
+  "t_end": "2026-12-06T02:46:01Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T02:44:11Z",
+  "t_end": "2026-12-06T02:44:46Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T03:02:01Z",
+  "t_end": "2026-12-06T03:56:28Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T03:56:38Z",
+  "t_end": "2026-12-06T03:59:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T03:56:38Z",
+  "t_end": "2026-12-06T03:59:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T03:56:38Z",
+  "t_end": "2026-12-06T03:56:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T04:06:39Z",
+  "t_end": "2026-12-06T04:09:57Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T04:06:39Z",
+  "t_end": "2026-12-06T04:10:01Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T04:16:39Z",
+  "t_end": "2026-12-06T04:20:03Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T04:16:39Z",
+  "t_end": "2026-12-06T04:20:03Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T04:36:39Z",
+  "t_end": "2026-12-06T04:39:59Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T04:36:39Z",
+  "t_end": "2026-12-06T04:36:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T04:44:29Z",
+  "t_end": "2026-12-06T05:01:08Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T05:01:18Z",
+  "t_end": "2026-12-06T05:03:09Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T05:01:18Z",
+  "t_end": "2026-12-06T05:03:08Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T05:01:18Z",
+  "t_end": "2026-12-06T05:03:08Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T05:31:18Z",
+  "t_end": "2026-12-06T05:37:33Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T05:31:18Z",
+  "t_end": "2026-12-06T05:37:33Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T05:49:09Z",
+  "t_end": "2026-12-06T05:56:57Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T05:57:07Z",
+  "t_end": "2026-12-06T05:58:58Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T06:44:58Z",
+  "t_end": "2026-12-06T07:05:51Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T07:06:01Z",
+  "t_end": "2026-12-06T07:07:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T07:06:01Z",
+  "t_end": "2026-12-06T07:07:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T07:06:01Z",
+  "t_end": "2026-12-06T07:07:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T07:16:01Z",
+  "t_end": "2026-12-06T07:17:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T07:46:02Z",
+  "t_end": "2026-12-06T07:47:56Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T07:46:02Z",
+  "t_end": "2026-12-06T07:49:25Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T07:53:52Z",
+  "t_end": "2026-12-06T08:18:56Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T08:19:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T08:19:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T08:29:07Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T08:29:07Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T09:06:57Z",
+  "t_end": "2026-12-06T09:51:55Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T09:52:05Z",
+  "t_end": "2026-12-06T09:53:02Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T09:52:05Z",
+  "t_end": "2026-12-06T09:53:01Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T10:02:06Z",
+  "t_end": "2026-12-06T10:04:01Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T10:02:06Z",
+  "t_end": "2026-12-06T10:03:59Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T10:39:56Z",
+  "t_end": "2026-12-06T10:52:33Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T10:52:43Z",
+  "t_end": "2026-12-06T10:53:47Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T10:52:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T10:52:43Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T11:02:44Z",
+  "t_end": "2026-12-06T11:08:59Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T11:02:44Z",
+  "t_end": "2026-12-06T11:14:07Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T11:12:44Z",
+  "t_end": "2026-12-06T11:12:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T11:32:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T11:32:44Z",
+  "t_end": "2026-12-06T11:38:56Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T11:40:34Z",
+  "t_end": "2026-12-06T11:47:32Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T11:47:43Z",
+  "t_end": "2026-12-06T11:47:58Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T11:47:43Z",
+  "t_end": "2026-12-06T11:53:57Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T11:47:43Z",
+  "t_end": "2026-12-06T11:53:57Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T11:57:43Z",
+  "t_end": "2026-12-06T11:57:56Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T11:57:43Z",
+  "t_end": "2026-12-06T11:59:38Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T12:17:43Z",
+  "t_end": "2026-12-06T12:17:56Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T12:35:33Z",
+  "t_end": "2026-12-06T12:55:33Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T12:55:43Z",
+  "t_end": "2026-12-06T12:55:59Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T12:55:43Z",
+  "t_end": "2026-12-06T12:57:36Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T12:55:43Z",
+  "t_end": "2026-12-06T12:57:36Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T13:05:44Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T13:25:44Z",
+  "t_end": "2026-12-06T13:37:02Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T13:25:44Z",
+  "t_end": "2026-12-06T13:37:02Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T13:43:34Z",
+  "t_end": "2026-12-06T14:00:17Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T14:00:27Z",
+  "t_end": "2026-12-06T14:11:52Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T14:00:27Z",
+  "t_end": "2026-12-06T14:03:52Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T14:00:27Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T14:10:28Z",
+  "t_end": "2026-12-06T14:13:52Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T14:10:28Z",
+  "t_end": "2026-12-06T14:13:53Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T14:30:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T14:30:28Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T14:50:06Z",
+  "t_end": "2026-12-06T15:11:51Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T14:50:06Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T14:50:06Z",
+  "t_end": "2026-12-06T15:11:51Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T15:37:57Z",
+  "t_end": "2026-12-06T15:44:47Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T15:44:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T15:44:57Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T16:24:59Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T16:24:59Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T16:32:47Z",
+  "t_end": "2026-12-06T16:46:08Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T16:46:18Z",
+  "t_end": "2026-12-06T17:07:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T16:46:18Z",
+  "t_end": "2026-12-06T17:07:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T16:46:18Z",
+  "t_end": "2026-12-06T17:07:54Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T17:16:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T17:16:18Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T17:26:18Z",
+  "t_end": "2026-12-06T17:29:35Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T17:26:18Z",
+  "t_end": "2026-12-06T17:29:34Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T17:34:09Z",
+  "t_end": "2026-12-06T17:44:28Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T17:44:38Z",
+  "t_end": "2026-12-06T18:26:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T17:44:38Z",
+  "t_end": "2026-12-06T18:26:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T17:44:38Z",
+  "t_end": "2026-12-06T18:26:55Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T18:32:29Z",
+  "t_end": "2026-12-06T18:48:07Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T19:36:08Z",
+  "t_end": "2026-12-06T19:52:45Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T20:02:56Z",
+  "t_end": "2026-12-06T20:04:00Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T20:02:56Z",
+  "t_end": null,
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T20:22:56Z",
+  "t_end": "2026-12-06T20:24:00Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T20:22:56Z",
+  "t_end": "2026-12-06T20:24:00Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "tumu",
+  "t_start": "2026-12-06T20:40:46Z",
+  "t_end": "2026-12-06T20:48:26Z",
+  "reason": "çalıştırmalar arası boşluk"
+ },
+ {
+  "conn": "liman",
+  "t_start": "2026-12-06T20:48:36Z",
+  "t_end": "2026-12-06T20:49:32Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T20:48:36Z",
+  "t_end": "2026-12-06T20:49:33Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T20:48:36Z",
+  "t_end": "2026-12-06T20:49:32Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip1",
+  "t_start": "2026-12-06T20:58:36Z",
+  "t_end": "2026-12-06T21:00:30Z",
+  "reason": "sessizlik"
+ },
+ {
+  "conn": "takip2",
+  "t_start": "2026-12-06T20:58:36Z",
+  "t_end": "2026-12-06T21:09:57Z",
+  "reason": "sessizlik"
+ }
+]
