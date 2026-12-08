@@ -41,8 +41,8 @@
   "kopya": "https://web.archive.org/web/20260222012809/https://greekcitytimes.com/2025/10/07/greek-ship-transports-oil-turkey/",
   "zaman": "2026-02-22T01:28:09Z",
   "yol": "var olan kopya",
-  "denendi": "2026-12-07T03:21:21Z",
-  "hata": "URLError: <urlopen error [Errno 111] Connection refused>"
+  "denendi": "2026-12-08T08:49:43Z",
+  "hata": "HTTPError: HTTP Error 520: UNKNOWN"
  },
  "https://hurriyetdailynews.com/turkish-ministry-rejects-claims-of-continued-export-to-israel-amid-ban-192387": {
   "kopya": "https://web.archive.org/web/20261116134108/https://www.hurriyetdailynews.com/turkish-ministry-rejects-claims-of-continued-export-to-israel-amid-ban-192387",
