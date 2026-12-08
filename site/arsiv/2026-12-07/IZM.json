@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 308122000,
+  "imo": 9015199,
+  "ad": "NEDERLAND STREAM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-06T10:22:42Z",
+  "cikis_utc": "2026-12-07T10:49:54Z",
+  "sure_saat": 24.5,
+  "terminal": "",
+  "draft_giris_m": 7.0,
+  "draft_cikis_m": 7.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ALOHA"
+ },
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-06T17:31:33Z",
+  "cikis_utc": "2026-12-06T22:27:34Z",
+  "sure_saat": 4.9,
+  "terminal": "",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ESKIHISAR<=>TAVSANLI"
+ },
+ {
+  "mmsi": 271049234,
+  "imo": 9925631,
+  "ad": "YALOVA 4",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-07T04:54:20Z",
+  "cikis_utc": "2026-12-07T06:36:18Z",
+  "sure_saat": 1.7,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 271049234,
+  "imo": 9925631,
+  "ad": "YALOVA 4",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-07T10:30:50Z",
+  "cikis_utc": "2026-12-07T13:47:10Z",
+  "sure_saat": 3.3,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-07T10:43:14Z",
+  "cikis_utc": "",
+  "sure_saat": 17.9,
+  "terminal": "",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ESKIHISAR<=>TAVSANLI"
+ }
+]

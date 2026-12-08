@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 210795000,
+  "imo": 9048952,
+  "ad": "VTS CHRYSOVALANTIS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-05T20:41:04Z",
+  "cikis_utc": "2026-12-07T15:42:16Z",
+  "sure_saat": 43.0,
+  "terminal": "",
+  "draft_giris_m": 4.5,
+  "draft_cikis_m": 4.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "LARNACA PORT"
+ },
+ {
+  "mmsi": 209492000,
+  "imo": 9835161,
+  "ad": "VTS AYIA MARINA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-06T17:18:01Z",
+  "cikis_utc": "2026-12-07T02:33:10Z",
+  "sure_saat": 9.3,
+  "terminal": "",
+  "draft_giris_m": 4.5,
+  "draft_cikis_m": 4.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "LARNACA_PORT"
+ },
+ {
+  "mmsi": 255806264,
+  "imo": 9851713,
+  "ad": "CB CARIBIC",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-06T18:29:08Z",
+  "cikis_utc": "2026-12-07T12:42:04Z",
+  "sure_saat": 18.2,
+  "terminal": "",
+  "draft_giris_m": 9.7,
+  "draft_cikis_m": 9.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "IT PFX>CY DHK"
+ },
+ {
+  "mmsi": 209492000,
+  "imo": 9835161,
+  "ad": "VTS AYIA MARINA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-07T06:51:10Z",
+  "cikis_utc": "2026-12-07T13:45:14Z",
+  "sure_saat": 6.9,
+  "terminal": "",
+  "draft_giris_m": 4.5,
+  "draft_cikis_m": 4.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "LARNACA_PORT"
+ }
+]

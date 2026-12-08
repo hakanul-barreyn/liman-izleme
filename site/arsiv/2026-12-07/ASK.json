@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 428009066,
+  "imo": 9839789,
+  "ad": "GAYA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-06T10:39:37Z",
+  "cikis_utc": "2026-12-07T04:11:49Z",
+  "sure_saat": 17.5,
+  "terminal": "",
+  "draft_giris_m": 4.4,
+  "draft_cikis_m": 4.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHQELON"
+ },
+ {
+  "mmsi": 210004055,
+  "imo": 9342562,
+  "ad": "SLUGGER",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-06T19:57:56Z",
+  "cikis_utc": "2026-12-07T04:10:22Z",
+  "sure_saat": 8.2,
+  "terminal": "EAPC petrol şamandıraları",
+  "draft_giris_m": 9.5,
+  "draft_cikis_m": 9.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "SEA FOR ORDER"
+ },
+ {
+  "mmsi": 210004055,
+  "imo": 9342562,
+  "ad": "SLUGGER",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-07T09:01:41Z",
+  "cikis_utc": "2026-12-07T12:11:42Z",
+  "sure_saat": 3.2,
+  "terminal": "EAPC petrol şamandıraları",
+  "draft_giris_m": 9.5,
+  "draft_cikis_m": 9.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "SEA FOR ORDER"
+ },
+ {
+  "mmsi": 428009066,
+  "imo": 9839789,
+  "ad": "GAYA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-07T13:58:16Z",
+  "cikis_utc": "2026-12-07T15:45:36Z",
+  "sure_saat": 1.8,
+  "terminal": "",
+  "draft_giris_m": 4.4,
+  "draft_cikis_m": 4.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHQELON"
+ }
+]

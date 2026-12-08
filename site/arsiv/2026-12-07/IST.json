@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 235112981,
+  "imo": 9114775,
+  "ad": "EXTRA ORDINARY",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-05T18:50:29Z",
+  "cikis_utc": "2026-12-07T15:39:50Z",
+  "sure_saat": 44.8,
+  "terminal": "",
+  "draft_giris_m": 6.7,
+  "draft_cikis_m": 6.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BOSPHORAS"
+ },
+ {
+  "mmsi": 667001423,
+  "imo": 9444936,
+  "ad": "ETNA",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-06T20:17:13Z",
+  "cikis_utc": "2026-12-06T21:59:13Z",
+  "sure_saat": 1.7,
+  "terminal": "",
+  "draft_giris_m": 5.0,
+  "draft_cikis_m": 5.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "KUMKAPI"
+ },
+ {
+  "mmsi": 636025074,
+  "imo": 9256418,
+  "ad": "MSC PROSPERITY II",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-07T10:59:12Z",
+  "cikis_utc": "2026-12-07T15:44:21Z",
+  "sure_saat": 4.8,
+  "terminal": "",
+  "draft_giris_m": 10.7,
+  "draft_cikis_m": 10.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "TRTEK"
+ }
+]
