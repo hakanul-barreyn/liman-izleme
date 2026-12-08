@@ -47,8 +47,64 @@ MID_ISO3 = {
 }
 
 
-def ulke_adi(iso3: str | None) -> str:
-    return ISO3_AD.get(iso3 or "", iso3 or "")
+# İngilizce ve Arapça adlar (CLDR, Unicode; birkaç ad kısaltıldı)
+ISO3_EN = {
+    "ALB": "Albania", "ARE": "UAE", "ARG": "Argentina", "ATG": "Antigua and Barbuda", "AUS": "Australia",
+    "AZE": "Azerbaijan", "BEL": "Belgium", "BGD": "Bangladesh", "BGR": "Bulgaria", "BHR": "Bahrain",
+    "BHS": "Bahamas", "BLZ": "Belize", "BOL": "Bolivia", "BRA": "Brazil", "BRB": "Barbados", "CAN": "Canada",
+    "CHE": "Switzerland", "CHL": "Chile", "CHN": "China", "CIV": "Côte d’Ivoire", "CMR": "Cameroon",
+    "COK": "Cook Islands", "COL": "Colombia", "COM": "Comoros", "CUB": "Cuba", "CYP": "Cyprus", "DEU": "Germany",
+    "DJI": "Djibouti", "DMA": "Dominica", "DNK": "Denmark", "DOM": "Dominican Republic", "DZA": "Algeria",
+    "ECU": "Ecuador", "EGY": "Egypt", "ERI": "Eritrea", "ESP": "Spain", "EST": "Estonia", "FIN": "Finland",
+    "FRA": "France", "GAB": "Gabon", "GBR": "United Kingdom", "GEO": "Georgia", "GHA": "Ghana", "GIB": "Gibraltar",
+    "GNB": "Guinea-Bissau", "GNQ": "Equatorial Guinea", "GRC": "Greece", "GUY": "Guyana", "HKG": "Hong Kong",
+    "HND": "Honduras", "HRV": "Croatia", "IDN": "Indonesia", "IMN": "Isle of Man", "IND": "India", "IRL": "Ireland",
+    "IRN": "Iran", "IRQ": "Iraq", "ISL": "Iceland", "ISR": "Israel", "ITA": "Italy", "JAM": "Jamaica",
+    "JOR": "Jordan", "JPN": "Japan", "KAZ": "Kazakhstan", "KEN": "Kenya", "KHM": "Cambodia",
+    "KNA": "Saint Kitts and Nevis", "KOR": "South Korea", "KWT": "Kuwait", "LBN": "Lebanon", "LBR": "Liberia",
+    "LBY": "Libya", "LCA": "Saint Lucia", "LKA": "Sri Lanka", "LTU": "Lithuania", "LUX": "Luxembourg", "LVA": "Latvia",
+    "MAR": "Morocco", "MDA": "Moldova", "MEX": "Mexico", "MHL": "Marshall Islands", "MLT": "Malta",
+    "MNE": "Montenegro", "MNG": "Mongolia", "MYS": "Malaysia", "NGA": "Nigeria", "NLD": "Netherlands",
+    "NOR": "Norway", "OMN": "Oman", "PAK": "Pakistan", "PAN": "Panama", "PER": "Peru", "PHL": "Philippines",
+    "PLW": "Palau", "POL": "Poland", "PRI": "Puerto Rico", "PRT": "Portugal", "QAT": "Qatar", "ROU": "Romania",
+    "RUS": "Russia", "SAU": "Saudi Arabia", "SDN": "Sudan", "SEN": "Senegal", "SGP": "Singapore",
+    "SLE": "Sierra Leone", "STP": "São Tomé and Príncipe", "SVN": "Slovenia", "SWE": "Sweden", "SYR": "Syria",
+    "TGO": "Togo", "THA": "Thailand", "TTO": "Trinidad and Tobago", "TUN": "Tunisia", "TUR": "Türkiye",
+    "TUV": "Tuvalu", "TWN": "Taiwan", "TZA": "Tanzania", "UKR": "Ukraine", "URY": "Uruguay", "USA": "United States",
+    "VCT": "Saint Vincent and the Grenadines", "VEN": "Venezuela", "VNM": "Vietnam", "VUT": "Vanuatu", "YEM": "Yemen",
+    "ZAF": "South Africa",
+}
+
+ISO3_AR = {
+    "ALB": "ألبانيا", "ARE": "الإمارات العربية المتحدة", "ARG": "الأرجنتين", "ATG": "أنتيغوا وبربودا",
+    "AUS": "أستراليا", "AZE": "أذربيجان", "BEL": "بلجيكا", "BGD": "بنغلاديش", "BGR": "بلغاريا", "BHR": "البحرين",
+    "BHS": "جزر البهاما", "BLZ": "بليز", "BOL": "بوليفيا", "BRA": "البرازيل", "BRB": "بربادوس", "CAN": "كندا",
+    "CHE": "سويسرا", "CHL": "تشيلي", "CHN": "الصين", "CIV": "ساحل العاج", "CMR": "الكاميرون", "COK": "جزر كوك",
+    "COL": "كولومبيا", "COM": "جزر القمر", "CUB": "كوبا", "CYP": "قبرص", "DEU": "ألمانيا", "DJI": "جيبوتي",
+    "DMA": "دومينيكا", "DNK": "الدانمرك", "DOM": "جمهورية الدومينيكان", "DZA": "الجزائر", "ECU": "الإكوادور",
+    "EGY": "مصر", "ERI": "إريتريا", "ESP": "إسبانيا", "EST": "إستونيا", "FIN": "فنلندا", "FRA": "فرنسا",
+    "GAB": "الغابون", "GBR": "المملكة المتحدة", "GEO": "جورجيا", "GHA": "غانا", "GIB": "جبل طارق",
+    "GNB": "غينيا بيساو", "GNQ": "غينيا الاستوائية", "GRC": "اليونان", "GUY": "غيانا", "HKG": "هونغ كونغ",
+    "HND": "هندوراس", "HRV": "كرواتيا", "IDN": "إندونيسيا", "IMN": "جزيرة مان", "IND": "الهند", "IRL": "أيرلندا",
+    "IRN": "إيران", "IRQ": "العراق", "ISL": "آيسلندا", "ISR": "إسرائيل", "ITA": "إيطاليا", "JAM": "جامايكا",
+    "JOR": "الأردن", "JPN": "اليابان", "KAZ": "كازاخستان", "KEN": "كينيا", "KHM": "كمبوديا",
+    "KNA": "سانت كيتس ونيفيس", "KOR": "كوريا الجنوبية", "KWT": "الكويت", "LBN": "لبنان", "LBR": "ليبيريا",
+    "LBY": "ليبيا", "LCA": "سانت لوسيا", "LKA": "سريلانكا", "LTU": "ليتوانيا", "LUX": "لوكسمبورغ", "LVA": "لاتفيا",
+    "MAR": "المغرب", "MDA": "مولدوفا", "MEX": "المكسيك", "MHL": "جزر مارشال", "MLT": "مالطا", "MNE": "الجبل الأسود",
+    "MNG": "منغوليا", "MYS": "ماليزيا", "NGA": "نيجيريا", "NLD": "هولندا", "NOR": "النرويج", "OMN": "عُمان",
+    "PAK": "باكستان", "PAN": "بنما", "PER": "بيرو", "PHL": "الفلبين", "PLW": "بالاو", "POL": "بولندا",
+    "PRI": "بورتوريكو", "PRT": "البرتغال", "QAT": "قطر", "ROU": "رومانيا", "RUS": "روسيا",
+    "SAU": "المملكة العربية السعودية", "SDN": "السودان", "SEN": "السنغال", "SGP": "سنغافورة", "SLE": "سيراليون",
+    "STP": "ساو تومي وبرينسيبي", "SVN": "سلوفينيا", "SWE": "السويد", "SYR": "سوريا", "TGO": "توغو", "THA": "تايلاند",
+    "TTO": "ترينيداد وتوباغو", "TUN": "تونس", "TUR": "تركيا", "TUV": "توفالو", "TWN": "تايوان", "TZA": "تنزانيا",
+    "UKR": "أوكرانيا", "URY": "أورغواي", "USA": "الولايات المتحدة", "VCT": "سانت فنسنت وجزر غرينادين",
+    "VEN": "فنزويلا", "VNM": "فيتنام", "VUT": "فانواتو", "YEM": "اليمن", "ZAF": "جنوب أفريقيا",
+}
+
+
+def ulke_adi(iso3: str | None, dil: str = "tr") -> str:
+    tablo = {"en": ISO3_EN, "ar": ISO3_AR}.get(dil, ISO3_AD)
+    return tablo.get(iso3 or "", ISO3_AD.get(iso3 or "", iso3 or ""))
 
 
 def bayrak(iso3: str | None = None, mmsi=None) -> str:

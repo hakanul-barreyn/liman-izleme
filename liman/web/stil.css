@@ -14,6 +14,14 @@
   font-stretch:62% 125%;font-display:swap;
   unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(../vendor/fonts/plex-arabic-400.woff2) format("woff2");font-weight:400;
+  font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(../vendor/fonts/plex-arabic-600.woff2) format("woff2");font-weight:500 650;
+  font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(../vendor/fonts/plex-arabic-700.woff2) format("woff2");font-weight:651 900;
+  font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:"Noto Naskh Arabic";src:url(../vendor/fonts/noto-naskh-arabic.woff2) format("woff2");font-weight:400 700;
+  font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
 :root{
   color-scheme:light;
   --plane:#f2f5f7;--paper:#ffffff;--paper-2:#f6f8fa;
@@ -622,3 +630,44 @@ svg.aylik .eksik-yazi{font:11.5px var(--font);fill:var(--ink-3)}
   .kaynakca a{text-decoration:underline}
 }
 @media (max-width:600px){.sekil{padding:10px 6px 8px}.sekil .grafik-kaydir svg.aylik{min-width:640px}}
+
+/* ---------- dil seçici ---------- */
+.dil-sec{display:flex;gap:2px;font-size:13px}
+.dil-sec a{padding:4px 8px;border-radius:6px;text-decoration:none;color:var(--ink-2)}
+.dil-sec a:hover{background:var(--hover);color:var(--ink)}
+.dil-sec a[aria-current]{color:var(--ink);font-weight:650}
+/* ---------- dünyadan İsrail'e ---------- */
+.dunya-ozet .dunya-bas,.dunya-liste li{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr) 64px 56px;
+  gap:12px;align-items:center}
+.dunya-ozet .dunya-bas{font-size:12.5px;color:var(--ink-3);padding:0 0 6px;border-bottom:1px solid var(--rule)}
+.dunya-ozet .dunya-bas span:nth-child(n+3),.dunya-liste .s,.dunya-liste .p{text-align:end;font-variant-numeric:tabular-nums}
+.dunya-liste{list-style:none;margin:0 0 10px;padding:0}
+.dunya-liste li{padding:5px 0;border-bottom:1px solid var(--rule-2);font-size:15px}
+.dunya-liste .cubuk{display:block;height:10px}
+.dunya-liste .cubuk i{display:block;height:100%;min-width:2px;background:var(--ink-3);border-radius:0 3px 3px 0}
+.dunya-liste .p{color:var(--ink-2);font-size:13.5px}
+.dunya-liste li.vurgu{font-weight:650}
+.dunya-liste li.vurgu .cubuk i{background:var(--c-dogrudan)}
+@media (max-width:760px){
+  .dunya-ozet .dunya-bas,.dunya-liste li{grid-template-columns:minmax(88px,120px) minmax(0,1fr) 52px 46px;gap:8px}
+  .dil-sec{order:3}
+}
+/* ---------- Arapça: sağdan sola ---------- */
+:root[lang="ar"]{--font:"IBM Plex Sans Arabic","Archivo",system-ui,"Segoe UI",Tahoma,sans-serif;
+  --serif:"Noto Naskh Arabic","IBM Plex Sans Arabic","Source Serif 4",serif}
+[dir="rtl"] body{font-size:16px;line-height:1.65}
+[dir="rtl"] .ust nav{margin-right:0;margin-left:auto}
+[dir="rtl"] th,[dir="rtl"] td{text-align:right}
+[dir="rtl"] td.sayi,[dir="rtl"] th.sayi{text-align:left}
+[dir="rtl"] .defter-liste .kayit{padding-left:0;padding-right:20px;border-left:0;border-right:3px solid var(--rule)}
+[dir="rtl"] .yol-tur{padding:20px 0 4px 24px}
+[dir="rtl"] .yol-tur+.yol-tur{padding-left:24px;padding-right:24px;border-left:0;border-right:1px solid var(--rule)}
+[dir="rtl"] .yol-tur svg{transform:scaleX(-1)}
+[dir="rtl"] .guven ul{padding-left:0;padding-right:18px}
+[dir="rtl"] .dunya-liste .cubuk i{border-radius:3px 0 0 3px}
+[dir="rtl"] .sonuc,[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{font-stretch:100%;letter-spacing:0}
+[dir="rtl"] .defter-liste .kayit b,[dir="rtl"] .yol-tur .adet{font-stretch:100%}
+@media (max-width:760px){
+  [dir="rtl"] .defter-liste .kayit{padding-right:14px}
+  [dir="rtl"] .yol-tur,[dir="rtl"] .yol-tur+.yol-tur{padding:18px 0 4px;border-right:0}
+}

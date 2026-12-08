@@ -44,3 +44,23 @@ if npm pack "@fontsource-variable/source-serif-4" --silent >/dev/null 2>&1; then
 else
   echo "Serif yazı tipi indirilemedi; sistem yazı tipi kullanılacak"
 fi
+
+# Arapça sayfa için yazı tipleri (SIL Open Font License): arayüz IBM Plex Sans Arabic, alıntılar Noto Naskh Arabic
+if npm pack "@fontsource/ibm-plex-sans-arabic" --silent >/dev/null 2>&1; then
+  mkdir pa && tar -xzf fontsource-ibm-plex-sans-arabic-*.tgz -C pa
+  for w in 400 600 700; do
+    c="pa/package/files/ibm-plex-sans-arabic-arabic-$w-normal.woff2"
+    if [ -f "$c" ]; then cp "$c" "$OUT/fonts/plex-arabic-$w.woff2"; echo "Yazı tipi: $(basename "$c")"; fi
+  done
+else
+  echo "Arapça yazı tipi indirilemedi; sistem yazı tipi kullanılacak"
+fi
+if npm pack "@fontsource-variable/noto-naskh-arabic" --silent >/dev/null 2>&1; then
+  mkdir na && tar -xzf fontsource-variable-noto-naskh-arabic-*.tgz -C na
+  for kind in full wght; do
+    c="na/package/files/noto-naskh-arabic-arabic-$kind-normal.woff2"
+    if [ -f "$c" ]; then cp "$c" "$OUT/fonts/noto-naskh-arabic.woff2"; echo "Yazı tipi: $(basename "$c")"; break; fi
+  done
+else
+  echo "Arapça serif yazı tipi indirilemedi; sistem yazı tipi kullanılacak"
+fi

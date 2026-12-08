@@ -476,7 +476,7 @@ def _dunya(cfg, con, dunya, directions, rdir, vessels, m2k, pages, bilgi, legend
         satir.append([link, _n(len(rs)), _n(gsay(rs)), f"%{100 * len(rs) / len(recs):.1f}".replace(".", ",")])
     limanlar = Counter((r["o"], r["oc3"]) for r in recs if r["oc3"])
     lrows = [[E(o), E(ulke_adi(c) or c), _n(n)] for (o, c), n in limanlar.most_common(30)]
-    body = (f'<main class="sayfa rapor" id="icerik"><header><h1>Gemiler ve seferler</h1>'
+    body = (f'<main class="sayfa rapor" id="icerik"><header><h1>Dünyadan {E(hedef_ad)} limanlarına</h1>'
             f'<p class="giris">Dünyanın her yerinden {E(hedef_ad)} limanlarına gelen gemiler ve her varıştan önceki son uğrak. '
             'Global Fishing Watch liman ziyaretlerinden; bir ülkeye tıklayınca o ülkeden gelen gemiler gemi gemi açılır.</p></header>'
             f'<nav class="dugmeler yon" aria-label="Yön">{yon}</nav>'
@@ -487,7 +487,7 @@ def _dunya(cfg, con, dunya, directions, rdir, vessels, m2k, pages, bilgi, legend
             '<p class="eylemler"><a class="eylem" href="dunya-seferler.csv" download>Bütün varışlar (CSV)</a></p>'
             '<h2>Geldikleri ülke</h2>' + _tbl(["Önceki uğrak ülkesi", "Varış", "Gemi", "Pay"], satir, num=(1, 2, 3))
             + '<h2>En sık son uğrak limanları</h2>' + _tbl(["Liman", "Ülke", "Varış"], lrows, num=(2,)) + "</main>")
-    _write(rdir / "dunya.html", _page(cfg, "Dünyadan " + hedef_ad, body, 1, "raporlar",
+    _write(rdir / "dunya.html", _page(cfg, "Dünyadan " + hedef_ad, body, 1, "dunya",
                                       desc=f"Dünyadan {hedef_ad} limanlarına {len(recs)} varış."))
     for c, rs in ulk.items():
         if c == "?":
@@ -507,7 +507,7 @@ def _dunya(cfg, con, dunya, directions, rdir, vessels, m2k, pages, bilgi, legend
              '<div class="gemi-liste" id="gemi-liste"><div class="gemi-bas" aria-hidden="true"><span>Gemi</span>'
              '<span>Varış</span><span>Son varış</span><span>Başlıca hat</span></div>'
              + "".join(_satir(cfg, E, directions, x, top) for x in sh) + "</div>" + ARAC + "</main>")
-        _write(rdir / f"dunya-{c.lower()}.html", _page(cfg, f"{ad} → {hedef_ad}", b, 1, "raporlar"))
+        _write(rdir / f"dunya-{c.lower()}.html", _page(cfg, f"{ad} → {hedef_ad}", b, 1, "dunya"))
     (rdir / "dunya-seferler.csv").write_bytes(_csv(
         [["Gemi", "MMSI", "Bayrak", "GFW tipi", "Önceki uğrak", "Önceki uğrak ülkesi", "Çıkış", "Varış limanı", "Varış"]]
         + [[r["name"] or "", r["ssvid"] or "", ulke_adi(r["flag"]), r["vtype"] or "", r["origin"] or "",

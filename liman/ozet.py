@@ -18,6 +18,9 @@ AY_K = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", 
 AY_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
          "December"]
 AY_EN_K = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+AY_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+AY_AR_K = [str(i) for i in range(1, 13)]  # Arapça ay adları sütun altına sığmaz: ay numarası
+FAM_AR = {"dogrudan": "مباشرة", "liman": "عبر ميناء دولة ثالثة", "sts": "من سفينة إلى سفينة", "karanlik": "مع إطفاء AIS"}
 
 
 def _aylar(a: str, b: str) -> list[str]:
@@ -55,11 +58,13 @@ def hesapla(cfg, con, recs: list[dict], tankerler: list[dict] | None = None) -> 
     out: dict = {"beyan": beyan, "liman_kisit": liman_kisit, "erken": erken, "son_gun": son_gun,
                  "son_tam_ay": son_tam_ay, "olusturma": now_utc().isoformat(timespec="seconds"),
                  "yonler": {}, "kapsama": {}}
+    def _et(a, ana):
+        return {"gun": str(a["gun"])[:10], "etiket": a.get("etiket") or "",
+                "etiket_en": a.get("etiket_en") or a.get("etiket") or "",
+                "etiket_ar": a.get("etiket_ar") or a.get("etiket_en") or a.get("etiket") or "", "ana": ana}
     out["_isaretler"] = sorted(
-        [{"gun": str(a["gun"])[:10], "etiket": a.get("etiket") or "", "etiket_en": a.get("etiket_en") or a.get("etiket") or "",
-          "ana": i == 0} for i, a in enumerate(aciklamalar) if a.get("etiket")]
-        + [{"gun": str(a["gun"])[:10], "etiket": a.get("etiket") or "", "etiket_en": a.get("etiket_en") or a.get("etiket") or "",
-            "ana": False} for a in (cfg.declaration.get("isaretler") or []) if a.get("gun")],
+        [_et(a, i == 0) for i, a in enumerate(aciklamalar) if a.get("etiket")]
+        + [_et(a, False) for a in (cfg.declaration.get("isaretler") or []) if a.get("gun")],
         key=lambda x: x["gun"])
     out["testler"] = [dict(x, gun=str(x["gun"])[:10]) for x in (cfg.declaration.get("testler") or []) if x.get("gun")]
     # kapsama: geçmiş taramanın hangi bölümü bitti
@@ -183,6 +188,7 @@ def hesapla(cfg, con, recs: list[dict], tankerler: list[dict] | None = None) -> 
                      "sahte": sum(1 for x in cik if (x.get("iz") or {}).get("sahte")
                                   or any(g.get("sahte") for g in x.get("bosluk") or []))}
     out["petrol"] = petrol_dengesi(cfg, cik, ds)
+    out["dunya"] = dunya_ozet(cfg, con, beyan)
     # bu sürümün veri kesiti: kayıtların sabit sıralı özetinin SHA-256'sı
     kesit = sorted([r["id"], r["y"], r["k"], r.get("m"), r.get("n"), r.get("o"), r.get("t0"), r.get("d"), r.get("t1")]
                    for r in recs)
@@ -190,6 +196,38 @@ def hesapla(cfg, con, recs: list[dict], tankerler: list[dict] | None = None) -> 
     out["veri_hash"] = hashlib.sha256(ham).hexdigest()
     out["kesit"] = kesit
     return out
+
+
+def dunya_ozet(cfg, con, beyan: str | None) -> dict:
+    """Dünyadan varış ülkesine (İsrail) gelen gemiler: her varıştan önceki son uğrağın ülkesi.
+
+    Kaynak 'dunya' tablosu (geçmiş taramada İsrail limanlarına uğrayan bütün gemilerin liman ziyaretleri). Beyandan
+    sonraki varışlar ülkelere göre sıralanır; Türkiye'nin sırası ve payı ayrıca verilir. Son uğrağı 45 günden eski ya da
+    kayıtsız olan varışlar ayrı sayılır."""
+    try:
+        rows = con.execute("SELECT ssvid, name, origin_iso3, t_arr FROM dunya WHERE t_arr IS NOT NULL").fetchall()
+    except Exception:  # noqa: BLE001  eski veritabanı
+        return {}
+    if not rows:
+        return {}
+    ev = {p.country for p in cfg.ports if p.role == "izlenen"}
+    ev3 = {c for c in ("TUR",) if "TR" in ev}
+    bas = beyan or "0000"
+    sonra = [r for r in rows if (r[3] or "") >= bas]
+    say: Counter = Counter()
+    gemi: dict[str, set] = defaultdict(set)
+    for m, ad, c3, _t in sonra:
+        k = c3 or "?"
+        say[k] += 1
+        gemi[k].add(m or ad)
+    bilinen = [(c, n) for c, n in say.most_common() if c != "?"]
+    toplam = sum(say.values())
+    sira = [{"iso3": c, "n": n, "gemi": len(gemi[c]), "pay": round(100 * n / toplam, 1)} for c, n in bilinen]
+    tr = next(({"sira": i + 1, **x} for i, x in enumerate(sira) if x["iso3"] in ev3), None)
+    ts = sorted(r[3] for r in rows)
+    return {"beyan": beyan, "toplam": toplam, "gemi": len({(m or ad) for m, ad, _c, _t in sonra}), "ulke": len(bilinen),
+            "kayitsiz": say.get("?", 0), "sira": sira[:15], "tr": tr, "ilk": ts[0], "son": ts[-1],
+            "hepsi": len(rows)}
 
 
 def petrol_dengesi(cfg, cik: list[dict], ds: list[dict]) -> dict:
@@ -237,7 +275,7 @@ def petrol_dengesi(cfg, cik: list[dict], ds: list[dict]) -> dict:
 
 
 # --------------------------------------------------------------------------- grafik
-def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int = 300, kimlik: str = "grafik",
+def aylik_svg(o: dict, y: str, *, en: bool = False, dil: str | None = None, genis: int = 1040, yuk: int = 300, kimlik: str = "grafik",
               aileli: bool = True) -> str:
     """Aylık sefer sayısı, sütun grafik (SVG). Beyan tarihleri kesik dikey çizgiyle işaretli."""
     d = o["yonler"].get(y)
@@ -255,7 +293,10 @@ def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int 
     n = len(aylar)
     bw = w / n
     gap = 2 if bw > 6 else 1
-    kisa = AY_EN_K if en else AY_K
+    dil = dil or ("en" if en else "tr")
+    en = dil == "en"
+    ar = dil == "ar"
+    kisa = AY_AR_K if ar else AY_EN_K if en else AY_K
     parts = []
     # ızgara ve eksen
     for v in range(0, ymax + 1, adim):
@@ -269,7 +310,7 @@ def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int 
         if i_b > 0:
             parts.append(f'<rect class="eksik" x="{sol}" y="{ust_p}" width="{bw * i_b:.1f}" height="{h}"/>')
             bos = next((i for i in range(i_b) if top[i]), i_b)  # baştaki boş aylar: yazı oraya
-            satir = (["Scan in", "progress"] if en else ["Tarama", "sürüyor"])
+            satir = (["المسح", "مستمر"] if ar else ["Scan in", "progress"] if en else ["Tarama", "sürüyor"])
             if bos * bw >= 54:
                 parts.append(f'<text class="eksik-yazi" x="{sol + bos * bw / 2:.1f}" y="{ust_p + h / 2:.1f}" text-anchor="middle">'
                              f'<tspan x="{sol + bos * bw / 2:.1f}">{satir[0]}</tspan>'
@@ -288,13 +329,14 @@ def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int 
             cls = f"s-{a}" if aileli else "s-tek"
             seg.append((cls, y0 - hh, hh))
             y0 -= hh
-        etiket = (f"{AY_EN[int(m[5:]) - 1] if en else AY[int(m[5:]) - 1]} {m[:4]}: {top[i]} "
-                  + ("voyages" if en else "sefer"))
+        etiket = (f"{(AY_AR if ar else AY_EN if en else AY)[int(m[5:]) - 1]} {m[:4]}: {top[i]} "
+                  + ("رحلة" if ar else "voyages" if en else "sefer"))
         if aileli and top[i]:
-            etiket += " (" + ", ".join(f"{(FAM_EN if en else harita.FAMILY_LABELS)[a].lower()} {x[a]}"
+            etiket += " (" + ", ".join(f"{(FAM_AR if ar else FAM_EN if en else harita.FAMILY_LABELS)[a].lower()} {x[a]}"
                                        for a in sira if x[a]) + ")"
         if kismi:
-            etiket += ". " + ("Month in progress; data incomplete." if en else "Ay sürüyor; veri eksik.")
+            etiket += ". " + ("الشهر لم ينته؛ البيانات ناقصة." if ar else "Month in progress; data incomplete." if en
+                              else "Ay sürüyor; veri eksik.")
         rects = "".join(f'<rect class="{c}" x="{x0:.1f}" y="{yy:.1f}" width="{max(bw - gap, 1):.1f}" height="{hh:.1f}"'
                         f'{' rx="1.5"' if j == len(seg) - 1 else ""}/>' for j, (c, yy, hh) in enumerate(seg))
         parts.append(f'<g class="ay{" kismi" if kismi else ""}"><title>{etiket}</title><rect class="isabet" x="{x0:.1f}" y="{ust_p}" '
@@ -315,7 +357,7 @@ def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int 
         gunler = 31
         frac = (int(g[8:10]) - 1) / gunler
         xx = sol + (i + frac) * bw
-        isaretler.append((xx, a["etiket_en"] if en else a["etiket"], a.get("ana")))
+        isaretler.append((xx, a.get("etiket_ar") or a["etiket_en"] if ar else a["etiket_en"] if en else a["etiket"], a.get("ana")))
     # etiketler: önce ana beyan, sonra diğerleri; çakışan etiket yazılmaz (çizgi kalır)
     yer_: list[tuple[float, float]] = []
     for xx, et, ana in sorted(isaretler, key=lambda t: (not t[2], t[0])):
@@ -325,9 +367,9 @@ def aylik_svg(o: dict, y: str, *, en: bool = False, genis: int = 1040, yuk: int 
         if all(a1 < b0 or a0 > b1 for b0, b1 in yer_):
             parts.append(f'<text class="beyan-yazi{" ana" if ana else ""}" x="{tx:.1f}" y="{ust_p - 10}" text-anchor="{anc}">{et}</text>')
             yer_.append((a0, a1))
-    ozet_ = (f"Monthly voyages from {o['yonler'][y]['A']} to {o['yonler'][y]['B']}" if en
+    ozet_ = ("عدد الرحلات حسب الشهر" if ar else f"Monthly voyages from {o['yonler'][y]['A']} to {o['yonler'][y]['B']}" if en
              else "Aylara göre sefer sayısı")
-    return (f'<svg class="aylik" id="{kimlik}" viewBox="0 0 {genis} {yuk}" role="img" aria-label="{ozet_}" '
+    return (f'<svg class="aylik" id="{kimlik}" dir="ltr" viewBox="0 0 {genis} {yuk}" role="img" aria-label="{ozet_}" '
             f'preserveAspectRatio="xMidYMid meet">{"".join(parts)}</svg>')
 
 

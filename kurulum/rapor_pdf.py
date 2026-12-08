@@ -91,7 +91,7 @@ def main(site: str, out: str) -> int:
 
 VERI = ["raporlar/tr-il-seferler.csv", "raporlar/tr-il-gemiler.csv", "raporlar/il-tr-seferler.csv", "raporlar/il-tr-gemiler.csv",
         "tankerler/tankerler.csv", "veri/tankerler.json", "veri/rapor-ozet.json", "veri/rapor-kesit.json", "veri/kaynaklar.csv",
-        "veri/gecmis.json", "veri/harita/seferler.json"]
+        "veri/gecmis.json", "veri/harita/seferler.json", "raporlar/dunya-seferler.csv"]
 
 
 def paketle(site: Path, hedef: Path) -> dict:

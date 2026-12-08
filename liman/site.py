@@ -42,10 +42,24 @@ AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağu
 # Ana menü sade: özet, rapor, harita, gemiler, tankerler, yöntem. Diğer sayfalar (beyan testi, canlı takip, limanlar,
 # geçmiş tarama, kanıt zinciri) Yöntem sayfasından ve ilgili yerlerden açılır; adresleri değişmez.
 NAV = [("index.html", "Özet", "ozet"), ("rapor/index.html", "Rapor", "rapor"), ("harita.html", "Harita", "harita"),
-       ("raporlar/index.html", "Gemiler", "raporlar"), ("tankerler/index.html", "Tankerler", "tankerler"),
-       ("yontem.html", "Yöntem", "yontem")]
+       ("raporlar/index.html", "Gemiler", "raporlar"), ("raporlar/dunya.html", "Dünya", "dunya"),
+       ("tankerler/index.html", "Tankerler", "tankerler"), ("yontem.html", "Yöntem", "yontem")]
+# İngilizce ve Arapça ana sayfalarda menü: aynı bölümler, o dildeki sayfa varsa ona gider (rapor İngilizce)
+NAV_DIL = {
+    "en": {"ozet": ("en.html", "Summary"), "rapor": ("rapor/en.html", "Report"), "harita": (None, "Map"),
+           "raporlar": (None, "Ships"), "dunya": (None, "World"), "tankerler": (None, "Tankers"), "yontem": (None, "Method")},
+    "ar": {"ozet": ("ar.html", "الملخص"), "rapor": ("rapor/en.html", "التقرير"), "harita": (None, "الخريطة"),
+           "raporlar": (None, "السفن"), "dunya": (None, "العالم"), "tankerler": (None, "الناقلات"),
+           "yontem": (None, "المنهجية")},
+}
+DILLER = (("tr", "index.html", "Türkçe"), ("en", "en.html", "English"), ("ar", "ar.html", "العربية"))
+ARAYUZ = {
+    "tr": {"atla": "İçeriğe geç", "tema": "Gece", "bolumler": "Bölümler", "dil": "Dil"},
+    "en": {"atla": "Skip to content", "tema": "Dark", "bolumler": "Sections", "dil": "Language"},
+    "ar": {"atla": "انتقل إلى المحتوى", "tema": "داكن", "bolumler": "الأقسام", "dil": "اللغة"},
+}
 # menüde olmayan sayfaların menüde hangi bölümün altında görüneceği
-NAV_UST = {"beyan": "ozet", "gemiler": "raporlar", "limanlar": "yontem", "gecmis": "yontem", "kanit": "yontem"}
+NAV_UST = {"beyan": "ozet", "dunya-ulke": "dunya", "gemiler": "raporlar", "limanlar": "yontem", "gecmis": "yontem", "kanit": "yontem"}
 TEMA = "<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>"
 EVENT_LABELS = {"gap": "AIS sinyali kesildi", "stop": "Açık denizde uzun durdu", "sts": "Denizde başka bir gemiyle buluştu",
                 "draught": "Limanda olmadan su çekimi değişti", "spoof": "Konum tutarsızlığı"}
@@ -113,24 +127,66 @@ def _marka(cfg) -> tuple[str, str]:
     return cfg.name, ""
 
 
+def _alt_bilgi(cfg, r: str, dil: str) -> str:
+    son = E(_tarih(cfg, iso(now_utc()), True))
+    if dil != "tr":
+        from . import ozet as _oz
+        t = now_utc().astimezone(ZoneInfo(cfg.tz))
+        ay = (_oz.AY_AR if dil == "ar" else _oz.AY_EN)[t.month - 1]
+        son = E(f"{t.day} {ay} {t.year}, {t:%H:%M}")
+    if dil == "en":
+        return (f'<footer class="alt-bilgi">Data: AIS messages broadcast by ships (<a href="https://aisstream.io">aisstream.io</a>). '
+                'Historical scan: <a href="https://globalfishingwatch.org">Powered by Global Fishing Watch.</a> '
+                'Map: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors. Each day’s records are sealed, see '
+                f'<a href="{r}kanit.html">Evidence chain</a>. Every mark on this site is a detection, not a verdict. '
+                f'Last update: {son} (Türkiye time).</footer>')
+    if dil == "ar":
+        return (f'<footer class="alt-bilgi">البيانات: رسائل AIS التي تبثها السفن (<a href="https://aisstream.io">aisstream.io</a>). '
+                'المسح التاريخي: <a href="https://globalfishingwatch.org">Powered by Global Fishing Watch.</a> '
+                'الخريطة: OpenFreeMap وOpenMapTiles ومساهمو OpenStreetMap. تُختم سجلات كل يوم، انظر '
+                f'<a href="{r}kanit.html">سلسلة الإثبات</a> (بالتركية). كل علامة في هذا الموقع رصدٌ لا حكم. '
+                f'آخر تحديث: <bdi>{son}</bdi> (بتوقيت تركيا).</footer>')
+    return (f'<footer class="alt-bilgi">Veri: gemilerin yayınladığı AIS mesajları (<a href="https://aisstream.io">aisstream.io</a>). '
+            f'Geçmiş tarama: <a href="https://globalfishingwatch.org">Powered by Global Fishing Watch.</a> '
+            f'Harita: OpenFreeMap, OpenMapTiles, OpenStreetMap katkıcıları. Her günün kayıtları mühürlenir, bkz. '
+            f'<a href="{r}kanit.html">Kanıt zinciri</a>. Sitedeki işaretler tespittir, hüküm değildir. '
+            f'Son güncelleme: {son}.</footer>')
+
+
+def dil_secici(r: str, dil: str, yol: dict | None = None) -> str:
+    """Dil seçici: yol = {dil: sayfa} (verilmezse ana sayfalar)."""
+    yol = yol or {k: h for k, h, _a in DILLER}
+    return (f'<nav class="dil-sec" aria-label="{E(ARAYUZ[dil]["dil"])}">'
+            + "".join(f'<a href="{r}{yol[k]}" hreflang="{k}" lang="{k}"{" aria-current=true" if k == dil else ""}>{E(a)}</a>'
+                      for k, _h, a in DILLER if k in yol) + '</nav>')
+
+
 def _page(cfg, title: str, body: str, depth: int, active: str, *, app: bool = False, scripts=(), desc: str = "",
-          head: str = "") -> str:
+          head: str = "", dil: str = "tr", diller: dict | None = None) -> str:
+    """diller: bu sayfanın başka dillerdeki karşılıkları {dil: yol}; verilirse menüde dil seçici ve hreflang bağlantıları."""
     r = "../" * depth
     v = cfg._surum
     aktif = NAV_UST.get(active, active)
-    nav = "".join(f'<a href="{r}{h}"{" aria-current=page" if k == aktif else ""}>{E(t)}</a>'
-                  for h, t, k in NAV if (k not in ("rapor", "ozet") or cfg.directions))
+    ui = ARAYUZ.get(dil, ARAYUZ["tr"])
+
+    def ogeler():
+        for h, t, k in NAV:
+            if k in ("rapor", "ozet") and not cfg.directions:
+                continue
+            if dil != "tr":
+                h2, t = NAV_DIL[dil][k]
+                h = h2 or h
+            yield h, t, k
+    nav = "".join(f'<a href="{r}{h}"{" aria-current=page" if k == aktif else ""}>{E(t)}</a>' for h, t, k in ogeler())
+    if diller:
+        head += "".join(f'<link rel="alternate" hreflang="{k}" href="{r}{u}">' for k, u in diller.items())
     ad, alt = _marka(cfg)
     kurgu = ('<div class="kurgu">Kurgusal deneme verisi: limanlar, ülkeler ve gemiler test için uydurulmuştur; '
              'gerçek bir olayı göstermez.</div>') if cfg.fictional else ""
-    foot = "" if app else (
-        f'<footer class="alt-bilgi">Veri: gemilerin yayınladığı AIS mesajları (<a href="https://aisstream.io">aisstream.io</a>). '
-        f'Geçmiş tarama: <a href="https://globalfishingwatch.org">Powered by Global Fishing Watch.</a> '
-        f'Harita: OpenFreeMap, OpenMapTiles, OpenStreetMap katkıcıları. Her günün kayıtları mühürlenir, bkz. '
-        f'<a href="{r}kanit.html">Kanıt zinciri</a>. Sitedeki işaretler tespittir, hüküm değildir. '
-        f'Son güncelleme: {E(_tarih(cfg, iso(now_utc()), True))}.</footer>')
+    foot = "" if app else _alt_bilgi(cfg, r, dil)
     js = "".join(f'<script src="{r}assets/{s}?v={v}" defer></script>' for s in scripts)
-    return (f'<!doctype html><html lang="tr"><head><meta charset="utf-8">'
+    yon = ' dir="rtl"' if dil == "ar" else ""
+    return (f'<!doctype html><html lang="{dil}"{yon}><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<title>{E(title)} – {E(ad)}</title><meta name="description" content="{E(desc or cfg.description)}">'
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="{E(ad)}">'
@@ -138,10 +194,11 @@ def _page(cfg, title: str, body: str, depth: int, active: str, *, app: bool = Fa
             f'<meta name="twitter:card" content="summary">'
             f'<link rel="icon" href="{FAVICON}"><meta name="color-scheme" content="light dark">{TEMA}'
             f'<link rel="stylesheet" href="{r}assets/stil.css?v={v}">{head}</head>'
-            f'<body class="{"uyg" if app else "icerik"}" data-tz="{E(cfg.tz)}"><a class="atla" href="#icerik">İçeriğe geç</a>'
-            f'<header class="ust"><a class="marka" href="{r}index.html">{SIMGE}<b>{E(ad)}</b>'
-            f'{f"<span>{E(alt)}</span>" if alt else ""}</a><nav aria-label="Bölümler">{nav}</nav>'
-            f'<button type="button" class="tema" id="tema">Gece</button></header>{kurgu}{body}{foot}'
+            f'<body class="{"uyg" if app else "icerik"}" data-tz="{E(cfg.tz)}"><a class="atla" href="#icerik">{E(ui["atla"])}</a>'
+            f'<header class="ust"><a class="marka" href="{r}{NAV_DIL[dil]["ozet"][0] if dil != "tr" else "index.html"}">{SIMGE}<b>{E(ad)}</b>'
+            f'{f"<span>{E(alt)}</span>" if alt and dil == "tr" else ""}</a><nav aria-label="{E(ui["bolumler"])}">{nav}</nav>'
+            f'{dil_secici(r, dil, diller) if diller else ""}'
+            f'<button type="button" class="tema" id="tema">{E(ui["tema"])}</button></header>{kurgu}{body}{foot}'
             f'<script src="{r}assets/ortak.js?v={v}" defer></script>{js}</body></html>')
 
 
@@ -257,11 +314,20 @@ def _index(cfg, recs, meta) -> str:
                  desc=f"{head}. {sub}")
 
 
-def _ana(cfg, o) -> str:
+def _ana(cfg, o, dil: str = "tr") -> str:
     d = next(iter(o["yonler"].values()), None)
-    desc = (f"Türkiye’nin İsrail’le ticareti durdurduğunu açıkladığı 2 Mayıs 2024’ten bu yana Türk limanlarından İsrail limanlarına "
-            f"{_n(d['sonra'])} sefer, {_n(d['gemi_sonra'])} gemi.") if d else cfg.description
-    return _page(cfg, "Beyan ve kayıt", anasayfa.build(cfg, o, E), 0, "ozet", desc=desc)
+    n = lambda x: anasayfa._sayi(x, dil)  # noqa: E731
+    if d:
+        desc = {"tr": f"Türkiye’nin İsrail’le ticareti durdurduğunu açıkladığı 2 Mayıs 2024’ten bu yana Türk limanlarından "
+                      f"İsrail limanlarına {n(d['sonra'])} sefer, {n(d['gemi_sonra'])} gemi.",
+                "en": f"Since Türkiye declared on 2 May 2024 that it had halted trade with Israel: {n(d['sonra'])} voyages "
+                      f"from Turkish ports to Israeli ports, {n(d['gemi_sonra'])} ships.",
+                "ar": f"منذ أن أعلنت تركيا في 2 مايو 2024 وقف التجارة مع إسرائيل: {n(d['sonra'])} رحلة من الموانئ التركية "
+                      f"إلى الموانئ الإسرائيلية، {n(d['gemi_sonra'])} سفينة."}[dil]
+    else:
+        desc = cfg.description
+    baslik = {"tr": "Beyan ve kayıt", "en": "Declaration and record", "ar": "التصريح والسجل"}[dil]
+    return _page(cfg, baslik, anasayfa.build(cfg, o, E, dil), 0, "ozet", desc=desc, dil=dil, diller=dict(anasayfa.DOSYA))
 
 
 # --------------------------------------------------------------------------- beyan
@@ -689,7 +755,8 @@ def build(cfg, con) -> None:
     # özet: ana sayfa ve rapor aynı sayılardan
     o = _dene("özet", ozet.hesapla, cfg, con, recs, ds)
     if o is not None:
-        _dene("ana sayfa", lambda: _write(out / "index.html", _ana(cfg, o)))
+        for dil_, ad_ in anasayfa.DOSYA.items():
+            _dene(f"ana sayfa ({dil_})", lambda dil_=dil_, ad_=ad_: _write(out / ad_, _ana(cfg, o, dil_)))
         _dene("rapor", makale.build, cfg, o, out)
         _dene("ekler", ekler.build, cfg, o, out)
     else:

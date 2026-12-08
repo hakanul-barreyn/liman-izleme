@@ -331,6 +331,15 @@ def test_ceyhan_dongusu_ve_sahte_konum(tmp_path):
     assert not site.HATALAR
     r = (cfg2.site_dir / "rapor" / "index.html").read_text()
     assert "Arşiv kopyası, 16 Kasım 2026" in r
+    for ad, dil, metin in (("index.html", "tr", "sefer</b> yapıldı"), ("en.html", "en", "voyages</b> from ports"),
+                           ("ar.html", "ar", "رحلة</b> من موانئ")):
+        h = (cfg2.site_dir / ad).read_text()
+        assert f'<html lang="{dil}"' in h and metin in h and 'hreflang="ar"' in h
+    assert 'dir="rtl"' in (cfg2.site_dir / "ar.html").read_text()
+    # Ceyhan çıkışının iz kaydı sözlük biçiminde de seyir defterine girer
+    from liman.tanker import adimlar
+    satirlar = adimlar(cfg2, {"t0": "2025-01-01T00:00:00Z", "o": "Ceyhan", "k": "dogrudan", "d": "Aşdod", "t1": "2025-01-04T00:00:00Z", "iz": {"acik": [["2025-01-03", 5.0]], "sahte": []}})
+    assert any("İsrail açık denizinde" in m for _t, m, _k in satirlar)
     tk = (cfg2.site_dir / "tankerler" / "index.html").read_text()
     assert "Limanlara uğramadan Ceyhan’a dönüş" in tk and "KIMOLOS" in tk
     assert 'id="azerbaycan"' in r and "Tablo 10." in r and "Şubat 2025" in r and "https://turan.az/x" in r

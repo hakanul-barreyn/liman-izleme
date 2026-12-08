@@ -293,9 +293,13 @@ def adimlar(cfg, r: dict) -> list[tuple[str | None, str, str]]:
         out.append((t0, f"AIS sinyali kesildi: {yer(cfg, lat0, lon0)} ({koordinat(lat0, lon0)})", "kapandi-il" if il0 else "kapandi"))
         out.append((t1, f"AIS sinyali yeniden geldi: {yer(cfg, lat1, lon1)} ({koordinat(lat1, lon1)})"
                     + (f", {_sayi(saat)} saat sonra" if saat else ""), "acildi-il" if il1 else "acildi"))
-    if r.get("iz"):
+    iz = r.get("iz")
+    if isinstance(iz, dict):  # Ceyhan çıkışının iz biçimi: {"acik": [[gün, saat], ...], "sahte": [...]}
+        iz = [[t, g, h] for t in ("acik", "sahte") for g, h in iz.get(t) or []]
+    iz = [x for x in iz or [] if isinstance(x, (list, tuple)) and len(x) == 3]
+    if iz:
         for tur, ad in (("acik", "İsrail açık denizinde AIS konumu"), ("sahte", "Sahte konum, Beyrut havalimanı (İsrail’in GPS karıştırması)")):
-            gunler = [(g, h) for t, g, h in r["iz"] if t == tur]
+            gunler = [(g, h) for t, g, h in iz if t == tur]
             if gunler:
                 ozet_ = ", ".join(f"{int(g[8:10])} {KISA_AY[int(g[5:7]) - 1]} ({_sayi(h, 0)} sa)" for g, h in gunler[:6])
                 out.append((f"{gunler[0][0]}T00:00:00Z", f"{ad}: {len(gunler)} gün, {ozet_}" + (" …" if len(gunler) > 6 else ""),

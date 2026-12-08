@@ -29,7 +29,9 @@
   function temaDugmesi() {
     const b = document.getElementById('tema');
     if (!b) return;
-    const yaz = () => { b.textContent = LI.tema() === 'dark' ? 'Gündüz' : 'Gece'; b.setAttribute('aria-label', LI.tema() === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'); };
+    const Y = {tr: ['Gündüz', 'Gece', 'Açık temaya geç', 'Koyu temaya geç'], en: ['Light', 'Dark', 'Switch to light theme', 'Switch to dark theme'],
+               ar: ['فاتح', 'داكن', 'التبديل إلى المظهر الفاتح', 'التبديل إلى المظهر الداكن']}[doc.lang] || ['Gündüz', 'Gece', 'Açık temaya geç', 'Koyu temaya geç'];
+    const yaz = () => { const k = LI.tema() === 'dark'; b.textContent = k ? Y[0] : Y[1]; b.setAttribute('aria-label', k ? Y[2] : Y[3]); };
     yaz();
     b.addEventListener('click', () => {
       const yeni = LI.tema() === 'dark' ? 'light' : 'dark';
