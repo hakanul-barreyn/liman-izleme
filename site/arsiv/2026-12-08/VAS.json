@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 212313000,
+  "imo": 9631008,
+  "ad": "VTS AMMOCHOSTOS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-05T18:57:42Z",
+  "cikis_utc": "",
+  "sure_saat": 80.0,
+  "terminal": "",
+  "draft_giris_m": 5.4,
+  "draft_cikis_m": 5.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "VASILIKO PORT"
+ },
+ {
+  "mmsi": 636023387,
+  "imo": 9939606,
+  "ad": "LAGOM",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-08T04:21:04Z",
+  "cikis_utc": "2026-12-08T16:39:14Z",
+  "sure_saat": 12.3,
+  "terminal": "",
+  "draft_giris_m": 11.6,
+  "draft_cikis_m": 11.6,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "CYVAS"
+ },
+ {
+  "mmsi": 212319000,
+  "imo": 9631010,
+  "ad": "VTS KERYNEIA",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-08T16:35:28Z",
+  "cikis_utc": "",
+  "sure_saat": 10.2,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]

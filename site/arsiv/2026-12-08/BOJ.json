@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 207243000,
+  "imo": null,
+  "ad": "GOLDEN BLESSED",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-05T18:50:57Z",
+  "cikis_utc": "2026-12-08T04:58:36Z",
+  "sure_saat": 58.1,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": "BURGAS"
+ },
+ {
+  "mmsi": 207842760,
+  "imo": 1057713,
+  "ad": "MARS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-06T19:14:42Z",
+  "cikis_utc": "2026-12-08T16:52:23Z",
+  "sure_saat": 45.6,
+  "terminal": "",
+  "draft_giris_m": 5.3,
+  "draft_cikis_m": 5.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BURGAS"
+ },
+ {
+  "mmsi": 207622460,
+  "imo": 9974814,
+  "ad": "ALCOR",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-07T15:47:05Z",
+  "cikis_utc": "",
+  "sure_saat": 35.3,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 352002227,
+  "imo": 9384540,
+  "ad": "VIRGO STELLAR",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-08T04:16:28Z",
+  "cikis_utc": "2026-12-08T16:55:28Z",
+  "sure_saat": 12.7,
+  "terminal": "",
+  "draft_giris_m": 6.4,
+  "draft_cikis_m": 6.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BGBOJ"
+ }
+]
