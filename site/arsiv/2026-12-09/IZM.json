@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-07T10:43:14Z",
+  "cikis_utc": "2026-12-09T02:32:53Z",
+  "sure_saat": 39.8,
+  "terminal": "",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ESKIHISAR<=>TAVSANLI"
+ },
+ {
+  "mmsi": 308122000,
+  "imo": 9015199,
+  "ad": "NEDERLAND STREAM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-09T02:45:51Z",
+  "cikis_utc": "2026-12-09T17:06:59Z",
+  "sure_saat": 14.4,
+  "terminal": "",
+  "draft_giris_m": 7.0,
+  "draft_cikis_m": 7.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ALOHA"
+ }
+]
