@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 428009067,
+  "imo": 9839777,
+  "ad": "LUBRANI",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-09T16:31:02Z",
+  "cikis_utc": "2026-12-10T07:03:58Z",
+  "sure_saat": 14.5,
+  "terminal": "",
+  "draft_giris_m": 4.7,
+  "draft_cikis_m": 4.7,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHKELON"
+ },
+ {
+  "mmsi": 210004055,
+  "imo": 9342562,
+  "ad": "SLUGGER",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-09T16:36:10Z",
+  "cikis_utc": "2026-12-10T07:30:50Z",
+  "sure_saat": 14.9,
+  "terminal": "EAPC petrol şamandıraları",
+  "draft_giris_m": 9.5,
+  "draft_cikis_m": 9.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "SEA FOR ORDER"
+ }
+]

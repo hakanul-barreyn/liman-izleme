@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 428074072,
+  "imo": null,
+  "ad": "SAPIR2",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-12-09T02:36:00Z",
+  "cikis_utc": "2026-12-10T07:23:50Z",
+  "sure_saat": 28.8,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 636019647,
+  "imo": 9365843,
+  "ad": "ADMIRAL GALAXY",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-09T16:28:45Z",
+  "cikis_utc": "2026-12-10T07:30:16Z",
+  "sure_saat": 15.0,
+  "terminal": "",
+  "draft_giris_m": 11.0,
+  "draft_cikis_m": 9.8,
+  "draft_fark_m": -1.2,
+  "beyan_edilen_varis": "ILASH"
+ },
+ {
+  "mmsi": 428073873,
+  "imo": null,
+  "ad": "VENUS",
+  "tip": "Gezi / yelkenli",
+  "giris_utc": "2026-12-10T07:29:09Z",
+  "cikis_utc": "",
+  "sure_saat": 16.5,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]

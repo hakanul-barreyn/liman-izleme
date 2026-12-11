@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 210729000,
+  "imo": 9956733,
+  "ad": "ISLAND HORIZON",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-09T16:37:03Z",
+  "cikis_utc": "2026-12-10T07:10:53Z",
+  "sure_saat": 14.6,
+  "terminal": "",
+  "draft_giris_m": 7.0,
+  "draft_cikis_m": 7.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ASHDOD"
+ }
+]
