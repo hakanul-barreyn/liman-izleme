@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 636019061,
+  "imo": 9395927,
+  "ad": "CARMEL I",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-11T15:15:24Z",
+  "cikis_utc": "",
+  "sure_saat": 17.0,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 538007432,
+  "imo": 9689251,
+  "ad": "NOR NAOMI",
+  "tip": "Diğer",
+  "giris_utc": "2026-12-11T15:15:38Z",
+  "cikis_utc": "",
+  "sure_saat": 16.8,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 249896000,
+  "imo": 1043982,
+  "ad": "SEA GLORY",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-11T15:15:55Z",
+  "cikis_utc": "",
+  "sure_saat": 16.9,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
