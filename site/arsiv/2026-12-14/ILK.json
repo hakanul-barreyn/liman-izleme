@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 352002379,
+  "imo": 9135468,
+  "ad": "NACC KINGDOM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-13T13:14:07Z",
+  "cikis_utc": "2026-12-14T05:04:45Z",
+  "sure_saat": 15.8,
+  "terminal": "",
+  "draft_giris_m": 9.5,
+  "draft_cikis_m": 9.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ }
+]

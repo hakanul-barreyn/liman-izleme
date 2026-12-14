@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 428150014,
+  "imo": null,
+  "ad": "SHAHAR",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:14:15Z",
+  "cikis_utc": "2026-12-14T04:54:25Z",
+  "sure_saat": 15.7,
+  "terminal": "Kömür iskelesi",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 511100504,
+  "imo": 9258181,
+  "ad": "BAR DIVE 1",
+  "tip": "Bilinmiyor",
+  "giris_utc": "2026-12-13T13:16:15Z",
+  "cikis_utc": "2026-12-14T04:56:14Z",
+  "sure_saat": 15.7,
+  "terminal": "Kömür iskelesi",
+  "draft_giris_m": 2.5,
+  "draft_cikis_m": 2.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "HAIFA"
+ },
+ {
+  "mmsi": 428150010,
+  "imo": null,
+  "ad": "OFEK",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:19:16Z",
+  "cikis_utc": "2026-12-14T05:01:17Z",
+  "sure_saat": 15.7,
+  "terminal": "Kömür iskelesi",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 428000112,
+  "imo": 9132583,
+  "ad": "MAORA 1",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:20:55Z",
+  "cikis_utc": "2026-12-14T04:52:45Z",
+  "sure_saat": 15.5,
+  "terminal": "Kömür iskelesi",
+  "draft_giris_m": 4.3,
+  "draft_cikis_m": 4.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "HADERA PORT"
+ },
+ {
+  "mmsi": 428060000,
+  "imo": null,
+  "ad": "DANCHOR 4",
+  "tip": "Diğer",
+  "giris_utc": "2026-12-13T13:28:27Z",
+  "cikis_utc": "2026-12-14T04:22:27Z",
+  "sure_saat": 14.9,
+  "terminal": "Kömür iskelesi",
+  "draft_giris_m": 2.0,
+  "draft_cikis_m": 2.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "HADERA"
+ }
+]

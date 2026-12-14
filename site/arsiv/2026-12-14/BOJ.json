@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 207372000,
+  "imo": 7924293,
+  "ad": "NAVI",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-13T13:13:47Z",
+  "cikis_utc": "2026-12-14T04:57:18Z",
+  "sure_saat": 15.7,
+  "terminal": "",
+  "draft_giris_m": 4.3,
+  "draft_cikis_m": 4.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BURGAS"
+ },
+ {
+  "mmsi": 207842760,
+  "imo": 1057713,
+  "ad": "MARS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:14:23Z",
+  "cikis_utc": "2026-12-14T04:58:44Z",
+  "sure_saat": 15.7,
+  "terminal": "",
+  "draft_giris_m": 5.3,
+  "draft_cikis_m": 5.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BURGAS"
+ },
+ {
+  "mmsi": 314001087,
+  "imo": 9591820,
+  "ad": "NERMIN KARABEKIR",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-13T13:14:27Z",
+  "cikis_utc": "2026-12-14T04:53:31Z",
+  "sure_saat": 15.7,
+  "terminal": "",
+  "draft_giris_m": 5.0,
+  "draft_cikis_m": 5.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BGBOJ"
+ },
+ {
+  "mmsi": 207622460,
+  "imo": 9974814,
+  "ad": "ALCOR",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:20:16Z",
+  "cikis_utc": "2026-12-14T04:53:06Z",
+  "sure_saat": 15.5,
+  "terminal": "",
+  "draft_giris_m": 5.5,
+  "draft_cikis_m": 5.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BURGAS"
+ }
+]

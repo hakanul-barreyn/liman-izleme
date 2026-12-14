@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 210795000,
+  "imo": 9048952,
+  "ad": "VTS CHRYSOVALANTIS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-13T13:15:16Z",
+  "cikis_utc": "2026-12-14T04:59:05Z",
+  "sure_saat": 15.7,
+  "terminal": "",
+  "draft_giris_m": 4.5,
+  "draft_cikis_m": 4.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "LARNACA PORT"
+ },
+ {
+  "mmsi": 620800295,
+  "imo": 9152571,
+  "ad": "ZEG GLORY",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-13T13:20:31Z",
+  "cikis_utc": "2026-12-14T04:34:16Z",
+  "sure_saat": 15.2,
+  "terminal": "",
+  "draft_giris_m": 3.8,
+  "draft_cikis_m": 3.8,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "LARNACA"
+ }
+]
