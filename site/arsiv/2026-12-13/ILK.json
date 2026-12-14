@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 249896000,
+  "imo": 1043982,
+  "ad": "SEA GLORY",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-11T15:15:55Z",
+  "cikis_utc": "2026-12-13T00:41:22Z",
+  "sure_saat": 33.4,
+  "terminal": "",
+  "draft_giris_m": 12.9,
+  "draft_cikis_m": 12.9,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ILHFA"
+ },
+ {
+  "mmsi": 636022892,
+  "imo": 9589762,
+  "ad": "CAPTAIN CHRISTOS",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-12T07:40:59Z",
+  "cikis_utc": "2026-12-13T00:15:59Z",
+  "sure_saat": 16.6,
+  "terminal": "",
+  "draft_giris_m": 9.9,
+  "draft_cikis_m": 9.9,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "IL HFA"
+ },
+ {
+  "mmsi": 352002379,
+  "imo": 9135468,
+  "ad": "NACC KINGDOM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-13T13:14:07Z",
+  "cikis_utc": "",
+  "sure_saat": 15.8,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
