@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 273123040,
+  "imo": 9297541,
+  "ad": "FOSFOR",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-17T07:05:51Z",
+  "cikis_utc": "2026-12-17T14:15:03Z",
+  "sure_saat": 7.2,
+  "terminal": "",
+  "draft_giris_m": 8.0,
+  "draft_cikis_m": 8.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BATUMI"
+ }
+]

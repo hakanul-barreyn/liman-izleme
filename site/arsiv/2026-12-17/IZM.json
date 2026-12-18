@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 667002567,
+  "imo": 9630016,
+  "ad": "TOPTERIX",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-17T07:45:47Z",
+  "cikis_utc": "2026-12-17T14:52:41Z",
+  "sure_saat": 7.1,
+  "terminal": "",
+  "draft_giris_m": 4.2,
+  "draft_cikis_m": 4.2,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "TRYAL"
+ },
+ {
+  "mmsi": 271044109,
+  "imo": 9717577,
+  "ad": "HAMIDIYE",
+  "tip": "Yolcu gemisi",
+  "giris_utc": "2026-12-17T20:07:03Z",
+  "cikis_utc": "",
+  "sure_saat": 4.1,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
