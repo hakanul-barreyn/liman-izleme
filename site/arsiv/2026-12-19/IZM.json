@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 667002567,
+  "imo": 9630016,
+  "ad": "TOPTERIX",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-18T21:17:28Z",
+  "cikis_utc": "2026-12-19T00:32:28Z",
+  "sure_saat": 3.2,
+  "terminal": "",
+  "draft_giris_m": 4.2,
+  "draft_cikis_m": 4.2,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "TRYAL"
+ },
+ {
+  "mmsi": 308122000,
+  "imo": 9015199,
+  "ad": "NEDERLAND STREAM",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-18T21:27:12Z",
+  "cikis_utc": "2026-12-19T00:18:14Z",
+  "sure_saat": 2.9,
+  "terminal": "",
+  "draft_giris_m": 7.0,
+  "draft_cikis_m": 7.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "ALOHA"
+ }
+]
