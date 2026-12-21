@@ -1,0 +1,72 @@
+[
+ {
+  "mmsi": 207622460,
+  "imo": 9974814,
+  "ad": "ALCOR",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-20T16:09:56Z",
+  "cikis_utc": "",
+  "sure_saat": 30.6,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 207834730,
+  "imo": 9981908,
+  "ad": "ALIOTH",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-20T16:15:27Z",
+  "cikis_utc": "",
+  "sure_saat": 31.0,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 255915850,
+  "imo": 9634438,
+  "ad": "AQUARIUS",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-20T23:35:08Z",
+  "cikis_utc": "2026-12-21T15:11:08Z",
+  "sure_saat": 15.6,
+  "terminal": "",
+  "draft_giris_m": 10.8,
+  "draft_cikis_m": 10.8,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BG BOJ"
+ },
+ {
+  "mmsi": 207842760,
+  "imo": 1057713,
+  "ad": "MARS",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-21T05:21:03Z",
+  "cikis_utc": "2026-12-21T15:12:34Z",
+  "sure_saat": 9.9,
+  "terminal": "",
+  "draft_giris_m": 5.3,
+  "draft_cikis_m": 5.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BURGAS"
+ },
+ {
+  "mmsi": 314240000,
+  "imo": 9620126,
+  "ad": "MEDWAY HORIZON",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-21T05:41:19Z",
+  "cikis_utc": "2026-12-21T15:17:18Z",
+  "sure_saat": 9.6,
+  "terminal": "",
+  "draft_giris_m": 6.0,
+  "draft_cikis_m": 6.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BGBOJ"
+ }
+]
