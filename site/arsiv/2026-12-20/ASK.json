@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 249268000,
+  "imo": 9451544,
+  "ad": "M/Y SILENT GRACE",
+  "tip": "Tanker",
+  "giris_utc": "2026-12-20T16:07:49Z",
+  "cikis_utc": "",
+  "sure_saat": 7.8,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]

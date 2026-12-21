@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 311000683,
+  "imo": 9713753,
+  "ad": "KOBI REUGG",
+  "tip": "Diğer",
+  "giris_utc": "2026-12-20T16:07:31Z",
+  "cikis_utc": "",
+  "sure_saat": 7.9,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 345050010,
+  "imo": 9421582,
+  "ad": "ADMIRAL",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-20T16:10:17Z",
+  "cikis_utc": "",
+  "sure_saat": 7.7,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 305972000,
+  "imo": 9134153,
+  "ad": "MAJORELLE P",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-20T19:57:02Z",
+  "cikis_utc": "",
+  "sure_saat": 4.0,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "mmsi": 207622460,
+  "imo": 9974814,
+  "ad": "ALCOR",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-20T16:09:56Z",
+  "cikis_utc": "",
+  "sure_saat": 7.6,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 351282000,
+  "imo": 9118264,
+  "ad": "SAMENTHA",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-20T16:14:06Z",
+  "cikis_utc": "2026-12-20T20:29:11Z",
+  "sure_saat": 4.3,
+  "terminal": "",
+  "draft_giris_m": 9.0,
+  "draft_cikis_m": 9.0,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BG BOJ"
+ },
+ {
+  "mmsi": 207834730,
+  "imo": 9981908,
+  "ad": "ALIOTH",
+  "tip": "Römorkör / hizmet",
+  "giris_utc": "2026-12-20T16:15:27Z",
+  "cikis_utc": "",
+  "sure_saat": 7.7,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 667001723,
+  "imo": 8913071,
+  "ad": "CAPTAIN AMIR",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-20T16:23:09Z",
+  "cikis_utc": "2026-12-20T20:26:18Z",
+  "sure_saat": 4.1,
+  "terminal": "",
+  "draft_giris_m": 6.5,
+  "draft_cikis_m": 6.5,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "BGBOJ"
+ }
+]
