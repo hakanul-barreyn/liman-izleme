@@ -1,0 +1,16 @@
+[
+ {
+  "mmsi": 258039000,
+  "imo": 9747493,
+  "ad": "AURORA HORIZON",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-22T11:38:59Z",
+  "cikis_utc": "2026-12-22T19:26:56Z",
+  "sure_saat": 7.8,
+  "terminal": "",
+  "draft_giris_m": 5.1,
+  "draft_cikis_m": 5.1,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "EG DAM"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 249462000,
+  "imo": null,
+  "ad": "YM URANUS",
+  "tip": "Bilinmiyor",
+  "giris_utc": "2026-12-22T19:22:29Z",
+  "cikis_utc": "",
+  "sure_saat": 4.6,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 518999810,
+  "imo": null,
+  "ad": "SPUTNIK",
+  "tip": "Bilinmiyor",
+  "giris_utc": "2026-12-22T19:31:14Z",
+  "cikis_utc": "",
+  "sure_saat": 4.4,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ }
+]
