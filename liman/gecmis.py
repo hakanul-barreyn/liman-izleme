@@ -533,7 +533,7 @@ def _visit_place(cfg, e: dict) -> tuple[str | None, str, str | None, float | Non
     pv = e.get("port_visit") or {}
     anc = pv.get("startAnchorage") or pv.get("endAnchorage") or {}
     lat, lon = pos.get("lat", anc.get("lat")), pos.get("lon", anc.get("lon"))
-    c = cfg.country_from_iso3(anc.get("flag"))
+    c = cfg.country_from_iso3(kibris(anc.get("flag"), lat, lon))
     if lat is not None and lon is not None:
         code, _ = cfg.locate(lat, lon)
         if code and not cfg.port_by_code[code].approach:
@@ -592,6 +592,16 @@ def _merged(con, keys: list[str]) -> list[dict]:
             seen.setdefault(e.get("id") or f"{e.get('type')}|{e.get('start')}", e)
     return list(seen.values())
 
+
+
+def kibris(iso3: str | None, lat, lon) -> str | None:
+    """GFW, Kıbrıs adasındaki bütün limanları CYP olarak işaretler. Ada ikiye bölünmüş olduğundan Yeşil Hat'ın kuzeyindeki
+    limanlar (Gazimağusa, Girne, Gemikonağı, Teknecik, Kalecik) Kuzey Kıbrıs Türk Cumhuriyeti olarak ayrılır: 'CYN'.
+    Kıyıda Yeşil Hat doğuda 35,05° K'nin, batıda 32,75° D'nin ötesinde kalır; güneydeki ticari limanlar (Limasol,
+    Larnaka, Vasiliko, Baf, Dikelya) bu sınırın güneyindedir."""
+    if iso3 == "CYP" and lat is not None and lon is not None and lat >= 35.05 and lon >= 32.75:
+        return "CYN"
+    return iso3
 
 class _Tampon:
     """compute boyunca yazmaları biriktirir, sonda tek ve kısa bir işlemde uygular.
@@ -697,7 +707,7 @@ def compute(cfg, con, *_eski) -> int:
                 continue
             pv_ = e.get("port_visit") or {}
             anc = pv_.get("startAnchorage") or pv_.get("endAnchorage") or {}
-            visits.append({"c": c, "name": name, "code": code, "lat": lat, "lon": lon, "iso3": anc.get("flag"),
+            visits.append({"c": c, "name": name, "code": code, "lat": lat, "lon": lon, "iso3": kibris(anc.get("flag"), lat, lon),
                            "anc": str(anc.get("name") or "").upper(), "start": e["start"], "end": end, "vessel": e["vessel"],
                            "eid": e.get("id")})
         gl = sorted((_gap_info(g) for g in gaps if g.get("start")), key=lambda g: g["baslangic"])
@@ -859,7 +869,7 @@ def _offshore(cfg, con, vkeys, period, home, aktarma, via_h, direct_h, max_mids)
                     continue
                 pv_ = e.get("port_visit") or {}
                 visits.append({"c": c, "name": name, "code": code, "lat": lat, "lon": lon,
-                               "iso3": (pv_.get("startAnchorage") or {}).get("flag"),
+                               "iso3": kibris((pv_.get("startAnchorage") or {}).get("flag"), lat, lon),
                                "start": e["start"], "end": e.get("end") or e["start"], "vessel": e.get("vessel") or {}})
             # aynı günlerde hedef ülkede liman ziyareti varsa bu bekleme liman sırasıdır
             if any(v["c"] == z.country and v["start"] <= add_hours(t1, 24) and v["end"] >= add_hours(t0, -24) for v in visits):

@@ -22,7 +22,7 @@ YON_SVG = {
                 '<path d="M40 12H100" class="kesik"/><circle cx="112" cy="12" r="5" class="bos"/></svg>',
 }
 DOSYA = {"tr": "index.html", "en": "en.html", "ar": "ar.html"}
-ISO2_3 = {"TR": "TUR", "IL": "ISR", "EG": "EGY", "GR": "GRC", "CY": "CYP", "BG": "BGR"}
+ISO2_3 = {"TR": "TUR", "IL": "ISR", "EG": "EGY", "GR": "GRC", "CY": "CYP", "KK": "CYN", "BG": "BGR"}
 
 
 def _ts(s: str | None) -> float:
@@ -245,9 +245,9 @@ def build(cfg, o: dict, E, dil: str = "tr") -> str:
            f"The ship leaves a port in {A} and its next call is a port in {B}.",
            f"تغادر السفينة ميناءً في {A} وتكون محطتها التالية ميناءً في {B}.")),
         ("liman", L("Üçüncü ülke limanı üzerinden", "Via a third-country port", "عبر ميناء دولة ثالثة"), aile.get("liman", 0),
-         L("Arada Mısır, Yunanistan, Kıbrıs ya da Bulgaristan limanına uğruyor.",
-           "On the way it calls at a port in Egypt, Greece, Cyprus or Bulgaria.",
-           "تتوقف في الطريق في ميناء بمصر أو اليونان أو قبرص أو بلغاريا.")
+         L("Arada Mısır, Yunanistan, Güney ya da Kuzey Kıbrıs veya Bulgaristan limanına uğruyor.",
+           "On the way it calls at a port in Egypt, Greece, southern or northern Cyprus, or Bulgaria.",
+           "تتوقف في الطريق في ميناء بمصر أو اليونان أو جنوب قبرص أو شمالها أو بلغاريا.")
          + (L(f" En sık: {ara}.", f" Most often: {ara}.", f" الأكثر تكراراً: {ara}.") if ara else "")),
         ("karanlik", L("AIS kapatılarak ya da gizlenerek", "With AIS off or concealed", "مع إطفاء AIS أو إخفائه"), karanlik,
          L(f"Yolda konum sinyalini kapatıyor, sinyali {B} açıklarında kesiliyor, konumu GPS karıştırmasının sahte noktasında "

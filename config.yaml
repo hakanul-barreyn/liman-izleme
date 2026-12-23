@@ -105,7 +105,9 @@ ulkeler:
   TR: {ad: "Türkiye", iso3: "TUR", varis_anahtarlari: ["TURKEY", "TURKIYE", "CEYHAN", "ISKENDERUN", "MERSIN", "ALIAGA", "ISTANBUL", "AMBARLI", "IZMIT"]}
   IL: {ad: "İsrail", iso3: "ISR", varis_anahtarlari: ["ISRAEL", "HAIFA", "HAYFA", "ASHDOD", "ASHKELON", "ASKELON", "EILAT", "HADERA"]}
   EG: {ad: "Mısır", iso3: "EGY", varis_anahtarlari: ["EGYPT", "PORT SAID", "PORTSAID", "SAID", "DAMIETTA", "ALEXANDRIA", "DEKHEILA", "SUEZ"]}
-  CY: {ad: "Kıbrıs (GKRY)", iso3: "CYP", varis_anahtarlari: ["CYPRUS", "LIMASSOL", "LARNACA", "VASILIKO"]}
+  CY: {ad: "Güney Kıbrıs (GKRY)", iso3: "CYP", varis_anahtarlari: ["CYPRUS", "LIMASSOL", "LARNACA", "VASILIKO"]}
+  # GFW adadaki bütün limanları CYP sayar; Yeşil Hat'ın kuzeyindeki limanlar ayrılır (gecmis.kibris)
+  KK: {ad: "Kuzey Kıbrıs (KKTC)", iso3: "CYN", varis_anahtarlari: ["FAMAGUSTA", "GAZIMAGUSA", "MAGUSA", "KYRENIA", "GIRNE", "TRNC", "KKTC"]}
   GR: {ad: "Yunanistan", iso3: "GRC", varis_anahtarlari: ["GREECE", "PIRAEUS", "PIREAUS", "THESSALONIKI", "ELEFSIS"]}
   BG: {ad: "Bulgaristan", iso3: "BGR", varis_anahtarlari: ["BULGARIA", "BURGAS", "BOURGAS", "VARNA"]}
 

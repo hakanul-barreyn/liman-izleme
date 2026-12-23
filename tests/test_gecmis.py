@@ -350,3 +350,10 @@ def test_ceyhan_dongusu_ve_sahte_konum(tmp_path):
     kc = (cfg2.site_dir / "veri" / "kaynaklar.csv").read_text(encoding="utf-8-sig")
     assert "https://turan.az/x" in kc and "https://web.archive.org/web/20261116120000/https://turan.az/x" in kc
     assert "sha256sum -c SHA256SUMS.txt" in (cfg2.site_dir / "rapor" / "BENIOKU.txt").read_text()
+
+
+def test_kibris_kuzey_guney():
+    from liman.gecmis import kibris
+    from liman.ulkeler import ulke_adi
+    assert kibris("CYP", 35.12, 33.94) == "CYN" and kibris("CYP", 34.65, 33.02) == "CYP" and kibris("GRC", 37.9, 23.6) == "GRC"
+    assert ulke_adi("CYN") == "Kuzey Kıbrıs (KKTC)" and ulke_adi("CYP") == "Güney Kıbrıs (GKRY)"

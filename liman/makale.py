@@ -18,7 +18,7 @@ from .ulkeler import ISO3_AD, MID_ISO3
 ISO3_EN = {
     "PAN": "Panama", "LBR": "Liberia", "MHL": "Marshall Islands", "MLT": "Malta", "CMR": "Cameroon", "VUT": "Vanuatu",
     "PRT": "Portugal", "PLW": "Palau", "HKG": "Hong Kong", "BRB": "Barbados", "SGP": "Singapore", "ITA": "Italy",
-    "TUR": "Türkiye", "ISR": "Israel", "GRC": "Greece", "CYP": "Cyprus", "EGY": "Egypt", "BGR": "Bulgaria",
+    "TUR": "Türkiye", "ISR": "Israel", "GRC": "Greece", "CYP": "Cyprus (south)", "CYN": "Northern Cyprus (TRNC)", "EGY": "Egypt", "BGR": "Bulgaria",
     "ATG": "Antigua and Barbuda", "BHS": "Bahamas", "BLZ": "Belize", "COM": "Comoros", "DEU": "Germany", "DNK": "Denmark",
     "GBR": "United Kingdom", "GAB": "Gabon", "GNB": "Guinea-Bissau", "HND": "Honduras", "KNA": "Saint Kitts and Nevis",
     "MDA": "Moldova", "NLD": "Netherlands", "NOR": "Norway", "RUS": "Russia", "SLE": "Sierra Leone", "TGO": "Togo",
@@ -39,7 +39,8 @@ LIMAN_EN = {
     "Limasol": "Limassol", "Larnaka": "Larnaca", "Vasiliko": "Vasiliko", "Selanik": "Thessaloniki", "Burgaz": "Burgas",
     "Varna": "Varna", "İsrail kıyı yaklaşma alanı": "Israeli coastal approach zone",
 }
-ULKE_EN = {"Türkiye": "Türkiye", "İsrail": "Israel", "Mısır": "Egypt", "Yunanistan": "Greece", "Kıbrıs": "Cyprus",
+ULKE_EN = {"Türkiye": "Türkiye", "İsrail": "Israel", "Mısır": "Egypt", "Yunanistan": "Greece", "Kıbrıs": "Cyprus", "Güney Kıbrıs (GKRY)": "Cyprus (south)", "Kıbrıs (GKRY)": "Cyprus (south)",
+           "Kuzey Kıbrıs (KKTC)": "Northern Cyprus (TRNC)",
            "Bulgaristan": "Bulgaria", "İtalya": "Italy", "Rusya": "Russia", "Romanya": "Romania", "Gürcistan": "Georgia",
            "Ukrayna": "Ukraine", "Lübnan": "Lebanon", "Malta": "Malta", "İspanya": "Spain", "Fransa": "France",
            "Hırvatistan": "Croatia", "Slovenya": "Slovenia", "Arnavutluk": "Albania", "Karadağ": "Montenegro"}
@@ -184,7 +185,7 @@ def _tr(cfg, o, E) -> str:
     karanlik = a.get("karanlik", 0) + a.get("sts", 0)
     kutu = th.get("hedef_acik_deniz")
     kutu_s = (f"{kutu[0][0]}–{kutu[1][0]}° K, {kutu[0][1]}–{kutu[1][1]}° D".replace(".", ",") if kutu else "tanımlı değil")
-    ara_ulke = "Mısır, Yunanistan, Kıbrıs ve Bulgaristan"
+    ara_ulke = "Mısır, Yunanistan, Güney Kıbrıs, Kuzey Kıbrıs ve Bulgaristan"
     sifir = d.get("sifir_ay") or []
     sifir_tr = (f"{len(sifir)} ayda hiç sefer kaydedilmedi ({', '.join(_ay(m) for m in sifir)})" if sifir
                 else "Açıklamadan sonra hiçbir ayda sefer sayısı sıfıra inmedi")
@@ -760,7 +761,7 @@ def _en(cfg, o, E) -> str:
     karanlik = a.get("karanlik", 0) + a.get("sts", 0)
     kutu = th.get("hedef_acik_deniz")
     kutu_s = f"{kutu[0][0]}–{kutu[1][0]}° N, {kutu[0][1]}–{kutu[1][1]}° E" if kutu else "not defined"
-    via = "Egypt, Greece, Cyprus and Bulgaria"
+    via = "Egypt, Greece, southern Cyprus, northern Cyprus and Bulgaria"
     sifir = d.get("sifir_ay") or []
     sifir_en = (f"No voyages were recorded in {len(sifir)} month(s) ({', '.join(_ay(m, True) for m in sifir)})" if sifir
                 else "In no month after the announcement did the number of voyages fall to zero")

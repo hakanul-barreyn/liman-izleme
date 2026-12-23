@@ -112,7 +112,7 @@ class Port:
     retro_dark: bool = False    # geçmiş taramada bu limandan çıkan karanlık seferler aransın
 
 
-ISO3 = {"TR": "TUR", "IL": "ISR", "GR": "GRC", "BG": "BGR", "EG": "EGY", "CY": "CYP", "MT": "MLT",
+ISO3 = {"TR": "TUR", "IL": "ISR", "GR": "GRC", "BG": "BGR", "EG": "EGY", "CY": "CYP", "KK": "CYN", "MT": "MLT",
         "IT": "ITA", "LB": "LBN", "SY": "SYR", "RO": "ROU", "GE": "GEO", "AZ": "AZE", "RU": "RUS",
         "UA": "UKR", "JO": "JOR", "SA": "SAU", "AE": "ARE", "LY": "LBY", "TN": "TUN", "ES": "ESP",
         "FR": "FRA", "XX": "XXX", "YY": "YYY", "ZZ": "ZZZ"}
