@@ -1,0 +1,30 @@
+[
+ {
+  "mmsi": 563141200,
+  "imo": null,
+  "ad": "YM TRUST",
+  "tip": "Bilinmiyor",
+  "giris_utc": "2026-12-22T23:51:26Z",
+  "cikis_utc": "2026-12-23T06:18:26Z",
+  "sure_saat": 6.5,
+  "terminal": "",
+  "draft_giris_m": null,
+  "draft_cikis_m": null,
+  "draft_fark_m": null,
+  "beyan_edilen_varis": ""
+ },
+ {
+  "mmsi": 255915952,
+  "imo": 9351608,
+  "ad": "JPO VENUS",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-23T00:04:19Z",
+  "cikis_utc": "2026-12-23T06:25:20Z",
+  "sure_saat": 6.4,
+  "terminal": "",
+  "draft_giris_m": 12.2,
+  "draft_cikis_m": 11.4,
+  "draft_fark_m": -0.8,
+  "beyan_edilen_varis": "EGDAM"
+ }
+]

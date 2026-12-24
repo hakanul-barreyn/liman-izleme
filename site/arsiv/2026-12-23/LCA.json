@@ -1,0 +1,44 @@
+[
+ {
+  "mmsi": 374761000,
+  "imo": 9383730,
+  "ad": "BALAT",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-21T05:46:25Z",
+  "cikis_utc": "2026-12-23T06:28:37Z",
+  "sure_saat": 48.7,
+  "terminal": "",
+  "draft_giris_m": 7.3,
+  "draft_cikis_m": 7.3,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "CYLCA"
+ },
+ {
+  "mmsi": 538005137,
+  "imo": 9255189,
+  "ad": "DS MANATEE",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-22T11:32:25Z",
+  "cikis_utc": "2026-12-23T06:20:58Z",
+  "sure_saat": 18.8,
+  "terminal": "",
+  "draft_giris_m": 5.4,
+  "draft_cikis_m": 5.4,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "CYLCA"
+ },
+ {
+  "mmsi": 268267404,
+  "imo": 9397236,
+  "ad": "LADY ALBA",
+  "tip": "Kargo gemisi",
+  "giris_utc": "2026-12-23T00:26:40Z",
+  "cikis_utc": "2026-12-23T05:59:40Z",
+  "sure_saat": 5.5,
+  "terminal": "",
+  "draft_giris_m": 6.2,
+  "draft_cikis_m": 6.2,
+  "draft_fark_m": 0.0,
+  "beyan_edilen_varis": "CYLCA"
+ }
+]
